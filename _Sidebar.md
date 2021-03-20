@@ -6,6 +6,5 @@
  * [Documentation du service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Mail)
  * [Sécurisation du service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Mail)
 
-### Service B
-***
+## Service B
  * []()
