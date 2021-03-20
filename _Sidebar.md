@@ -1,7 +1,6 @@
 
 [Schéma WoodyToys](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
- ### Service Mail
-***
+ ## Service Mail
  * [Analyse service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-Mail)
  * [Etat des configurations du service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Mail)
  * [Documentation du service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Mail)
