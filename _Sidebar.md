@@ -13,10 +13,10 @@
  * [Sécurisation du service DNS](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-DNS)
 
 ## Service Web
- * [Analyse service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-Mail)
- * [Etat des configurations du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Mail)
- * [Documentation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Mail)
- * [Sécurisation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Mail)
+ * [Analyse service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-service-Web)
+ * [Etat des configurations du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Web)
+ * [Documentation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Web)
+ * [Sécurisation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Web)
 
 ## Service D
 
