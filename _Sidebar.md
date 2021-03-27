@@ -1,5 +1,12 @@
 
-[Schéma WoodyToys](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
+[Schéma WoodyToys](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)  
+
+ ## Service VoIP
+ * [Analyse service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-VoIPl)
+ * [Etat des configurations du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-VoIP)
+ * [Documentation du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-VoIP)
+ * [Sécurisation du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-VoIP)
+
  ## Service Mail
  * [Analyse service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-Mail)
  * [Etat des configurations du service Mail](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Mail)
@@ -17,8 +24,6 @@
  * [Etat des configurations du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Web)
  * [Documentation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Web)
  * [Sécurisation du service Web](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Web)
-
-## Service D
 
 ## Prototype
  * [Analyse et schéma]()
