@@ -4,9 +4,30 @@ Les employés de l'entreprise doivent pouvoir consulter leur courrier électroni
  * Ex : robin@wt2-7.ephec-ti.be
 
 # Identification et comparaison des solutions possibles
+<ins>**Les 2 protocoles utilisés</ins> :**
+ * SMTP : envoyer et recevoir les mails sur les serveurs
+ * POP/IMAP : récupérer les mails sur le serveur afin de les lires
 
 ## Descriptif des solutions possibles
+Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
+ * Exim
+ * Postfix 
+ * MDaemon
+
+Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
+ * Dovecot
+ * Zimbra
+ * MDaemon
+
 ## Comparatif (non finalisé)
+|   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
+| ------------- | ---------------------- | ------------------------------ | ------------------------ |
+|    Exim       | Linux/Unix + Mac Os    | SMTP + SSL + TLS               | Open Source              |
+|   Postfix     | Linux/Unix + Mac Os    | SMTP + SSL + TLS               | Propriétaire software    |
+|   MDaemon     |       Windows          | SMTP + POP3 + IMAP + SSL + TLS | Open Source              |
+|   Dovecot     | Linux/Unix + Mac Os    | IMAP + POP3 + TLS  + SSL       | Open Source              |
+|   Zimbra      |  Linux/Unix + Mac Os   | SMTP + POP3 + IMAP + SSL + TLS | Open Source/Propriétaire |
+
 ## Choix, descriptif précis et justification de la solution
 
 Nous avons choisi d’installer notre serveur mail avec Postfix, Dovecot et MySQL.
