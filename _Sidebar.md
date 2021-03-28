@@ -1,5 +1,6 @@
 
 [Schéma WoodyToys](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)  
+[Template](https://github.com/vvandenschrieck/template-wiki-admin-II/wiki)
 
  ## Service VoIP
  * [Analyse service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-VoIPl)
