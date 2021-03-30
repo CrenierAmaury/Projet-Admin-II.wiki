@@ -13,7 +13,7 @@
 |   Unbound     | All    |        |               |
 |   Microsoft DNS      |  Windows   |  |  |
 | CoreDNS | All | | |
-| CKnot | Linux/Unix | | |
+| Knot | Linux/Unix | | |
 
 ## Choix, descriptif précis et justification de la solution
 
