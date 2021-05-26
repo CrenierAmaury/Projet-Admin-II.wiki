@@ -43,5 +43,14 @@ Nous avons choisi d’installer notre serveur mail avec Postfix, Dovecot et MySQ
 Il y’a deux partie à développer pour le service mail :
   1. Transfert de courrier
   2. Livraison du courrier
- * Postfix : (MTA, Mail Transfert Agent), c’est un agent de transfert de courrier open-source, un service utilisé pour envoyer et recevoir des courriels. Il transfère les mails de votre serveur vers d’autres serveurs, sur le protocole SMTP.
+<ins>**Postfix**</ins>: (MTA, Mail Transfert Agent), c’est un agent de transfert de courrier open-source, un service utilisé pour envoyer et recevoir des courriels. Il transfère les mails de votre serveur vers d’autres serveurs, sur le protocole SMTP.
+ * Il est très complet et possède également une documentation très riche sur internet.
+ * Un des agents de transfert le plus utilisé.
+ * F
+
  * Dovecot : (MDA, Mail Deliver Agent), il délivre les mails de votre serveur à Outlook/Thunderbird.  C’est un serveur de messagerie IMAP et POP3 open source pour les systèmes de type Linux/UNIX.
+
+
+
+## Sources : 
+ * [Comparaison mail serveur](https://en.wikipedia.org/wiki/Comparison_of_mail_servers) 
