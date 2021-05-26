@@ -28,7 +28,7 @@ Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuve
  * Zimbra : détenue et développée par Zimbra, c'est une suite de logiciels de collaboration, qui comprend un serveur de messagerie et un client Web.
  * MDaemon : est une application de serveur de messagerie avec des fonctions de groupware pour Microsoft Windows. Il prend en charge plusieurs protocoles côté client, notamment IMAP , POP3 et SMTP.
 
-## Comparatif (non finalisé)
+## Comparatif 
 |   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
 | ------------- | ---------------------- | ------------------------------ | ------------------------ |
 |    Exim       | Linux/Unix + Mac Os    | SMTP + SSL + TLS               | Open Source              |
@@ -53,6 +53,18 @@ Il y’a deux partie à développer pour le service mail :
  * Il est très souvent utilisé avec postfix et est compatible avec celui-ci.
  * Il est simple à mettre en place et ne demande que très peu de mémoire.
  * Il est également possible de l'implémenter sur Linux (Debian)
+
+## Éléments de configuration : 
+ * Installer postfix et dovecot
+ * installation de la db mysql dans un conteneur docker
+ * Envoyer et recevoir des mails en local
+ * Ajouter un mx record + pouvoir communiquer avec le serveur maître
+ * Attribuer un mail pour chaque employés + contact
+ * Ajouter le nom de domaine pour le service mail
+ * Vérifier l'envoie de mail vers l'extérieur
+
+(Bonus)
+ * Chiffrement mail + anti-spam
 
 ## Sources : 
  * [Comparaison mail serveur](https://en.wikipedia.org/wiki/Comparison_of_mail_servers) 
