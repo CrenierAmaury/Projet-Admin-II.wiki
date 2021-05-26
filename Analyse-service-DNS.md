@@ -1,4 +1,4 @@
-# Besoins technique
+# Besoins techniques
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
