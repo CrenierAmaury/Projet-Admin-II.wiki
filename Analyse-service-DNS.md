@@ -17,3 +17,5 @@
 
 ## Choix, descriptif précis et justification de la solution
 
+## Eléments de configuration
+
