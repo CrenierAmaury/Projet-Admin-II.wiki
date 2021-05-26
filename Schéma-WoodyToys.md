@@ -1,7 +1,7 @@
-## Schéma logique
+## Schéma entreprise
 
 ![](https://github.com/CrenierAmaury/Projet-Admin-II/blob/DNS/Images/schemaLogique.png)
 
-## Schéma physique
+## Schéma prototype
 
 ![](https://github.com/CrenierAmaury/Projet-Admin-II/blob/DNS/Images/schemaPhysique.png)
