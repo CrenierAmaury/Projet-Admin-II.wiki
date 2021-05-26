@@ -7,27 +7,30 @@ Mettre les docker-compose.yml dans "./prototype"
 ## [**Doc avec les informations**](https://docs.google.com/spreadsheets/d/1Re9c7e90NGeAxREH_z-DHuPWyaUsQLc9RBquMmIMIXw/edit#gid=1859155075)
 
 Robin : 
-* Analyse mail + analyse services internes **Pour VDD**
-* Config mail + config réseaux internes (**postes users**) + résolution DNS (indiquer l'Ip du Serveur **Master**)
-* Documenter service mail (installation) **Pour VDD**
-* Sécurisation service mail **Pour VDD**
-* Finaliser le schéma entreprise **Pour VDD**
-* Doc + sécu réseaux internes à check **Pour VDD**
+* Analyse mail + analyse services internes **Pour Jeudi**
+* Finaliser le schéma entreprise **Pour Jeudi**
+* (avancé) : config réseaux internes (**postes users**) + résolution DNS (indiquer l'Ip du Serveur **Master**) **Pour Jeudi**
+* Config mail 
+* Documenter service mail (installation) 
+* Sécurisation service mail 
+* Doc + sécu réseaux internes à check 
 
 Victor: 
-* Analyse VoIp + Analyse Gestion proto **Pour VDD**
-* Config VoIp 
-* Documenter service VoIp (installation) **Pour VDD**
-* Sécurisation service VoIp  **Pour VDD**
-* Finaliser le schéma prototype + push sur GitHub le schéma (mettre les ports utilisés + text pour expliquer le schéma --> cb de conteneur sur tel ou tel VPS) **Pour VDD**
+* Analyse VoIp + Analyse Gestion proto **Pour Jeudi** 
+* Analyse Proto **Pour Jeudi**
+* Config VoIp **Pour Jeudi** (avancer un peu)
+* Finaliser le schéma prototype + push sur GitHub le schéma (mettre les ports utilisés + text pour expliquer le schéma --> cb de conteneur sur tel ou tel VPS) **Pour Jeudi** 
+* Documenter service VoIp (installation) 
+* Sécurisation service VoIp  
 * Config Gestion du prototype (Doc sur le wiki)
-* Doc Gestion proto  **Pour VDD**
-* Sécu gestion proto **Pour VDD**
+* Doc Gestion proto 
+* Sécu gestion proto 
 
 Amaury: 
-* Analayse Web + Analyse Dns **Pour VDD**
-* Doc Web + Dns **Pour VDD**
-* Config Web + Dns
+* Analayse Web + Analyse Dns **Pour Jeudi**
+* Config dns de base finie (résoudre le bug) **Pour Jeudi**
+* Config Web
+* Doc Web + Dns 
 * Config réseaux internes (Zone DNS interne + intranet)
-* Sécu dns + web **Pour VDD**
+* Sécu dns + web
 
