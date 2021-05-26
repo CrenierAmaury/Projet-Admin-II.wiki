@@ -20,7 +20,7 @@ Il sera également nécessaire de pouvoir attribuer des adresses mails au employ
 ## Descriptif des solutions possibles
 Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
  * Exim
- * Postfix 
+ * Postfix : est un serveur de messagerie électronique et un logiciel libre. Il peut être utilisé sur les système d'exploitation Linux et macOs. Il a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail
  * MDaemon
 
 Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
