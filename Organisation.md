@@ -5,7 +5,7 @@ Mettre les configs sur le Github dans **son propre dossier** avec un download.sh
 Mettre les docker-compose.yml dans "./prototype"
 
 ## [**Doc avec les informations**](https://docs.google.com/spreadsheets/d/1Re9c7e90NGeAxREH_z-DHuPWyaUsQLc9RBquMmIMIXw/edit#gid=1859155075)
-
+### [Schéma](https://lucid.app/lucidchart/fa9359e9-759e-49ab-b523-302d341b1261/edit?page=e8CfpmR3~kno#)
 Robin : 
 * Analyse mail + analyse services internes **Pour Jeudi**
 * Finaliser le schéma entreprise **Pour Jeudi**
