@@ -19,14 +19,14 @@ Il sera également nécessaire de pouvoir attribuer des adresses mails au employ
 
 ## Descriptif des solutions possibles
 Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
- * Exim
+ * Exim : Basé au départ sur smail, il a largement évolué pour devenir l'un des MTA les plus flexibles et robustes. Les con
  * Postfix : est un serveur de messagerie électronique et un logiciel libre. Il peut être utilisé sur les système d'exploitation Linux et macOs. Il a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail
- * MDaemon
+ * MDaemon : est une application de serveur de messagerie avec des fonctions de groupware pour Microsoft Windows
 
 Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
- * Dovecot
- * Zimbra
- * MDaemon
+ * Dovecot : est un serveur IMAP et POP3 open source pour les systèmes d'exploitation de type Unix. Il est rapide, simple à mettre en place, ne nécessite aucune administration particulière et utilise très peu de mémoire.
+ * Zimbra : détenue et développée par Zimbra, c'est une suite de logiciels de collaboration, qui comprend un serveur de messagerie et un client Web.
+ * MDaemon : est une application de serveur de messagerie avec des fonctions de groupware pour Microsoft Windows. Il prend en charge plusieurs protocoles côté client, notamment IMAP , POP3 et SMTP.
 
 ## Comparatif (non finalisé)
 |   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
