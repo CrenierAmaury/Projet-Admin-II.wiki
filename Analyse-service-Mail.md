@@ -49,7 +49,7 @@ Il y’a deux partie à développer pour le service mail :
  * Un des agents de transfert le plus utilisé et reconnu comme étant stable.
  * Implémentation possible sur Linux (Debian)
 
-<ins>**Dovecot **</ins>: (MDA, Mail Deliver Agent), il délivre les mails de votre serveur à Outlook/Thunderbird.  C’est un serveur de messagerie IMAP et POP3 open source pour les systèmes de type Linux/UNIX.
+<ins>**Dovecot**</ins>: (MDA, Mail Deliver Agent), il délivre les mails de votre serveur à Outlook/Thunderbird.  C’est un serveur de messagerie IMAP et POP3 open source pour les systèmes de type Linux/UNIX.
  * Il est très souvent utilisé avec postfix et est compatible avec celui-ci.
  * Il est simple à mettre en place et ne demande que très peu de mémoire.
  * Il est également possible de l'implémenter sur Linux (Debian)
