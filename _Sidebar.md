@@ -24,10 +24,10 @@
 
 
 ## Services internes
- * [Analyse services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-Mail)
- * [Etat des configurations du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-Mail)
- * [Documentation du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-Mail)
- * [Sécurisation du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Mail)
+ * [Analyse services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-services-internes)
+ * [Etat des configurations du services internes]()
+ * [Documentation du services internes]()
+ * [Sécurisation du services internes]()
 
  ## Service VoIP
  * [Analyse service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-VoIPl)
