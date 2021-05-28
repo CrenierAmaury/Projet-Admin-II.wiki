@@ -1,7 +1,7 @@
 # Besoins technique
 Les employés de l'entreprise doivent pouvoir consulter leur courrier électronique ainsi qu'en envoyer. Ces mails doivent également être fonctionnel en déplacement ou à domicile (accessible à l'intérieur comme à l'extérieur du réseau de l'entreprise). 
- * Leurs adresse Mail : nom.prenom@wt2-7.ephec.be
- * Ex : b2b@wt2-7.ephec-ti.be et contact@wt2-7.ephec-ti.be
+ * Leurs adresse Mail : nom.prenom@woodytoys.ephec.be
+ * Ex : b2b@woodytoys.ephec-ti.be et contact@woodytoys.ephec-ti.be
 
 Il est nécessaire de donc mettre en place une infrastructure mail contenant : 
  * un serveur SMTP 
