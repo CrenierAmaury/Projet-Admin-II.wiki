@@ -9,7 +9,7 @@ Mettre les docker-compose.yml dans "./prototype"
 Robin : 
 - [x] Analyse mail  **Pour Jeudi**
 - [x] analyse services internes **Pour Jeudi**
-- [ ] Finaliser le schéma entreprise **Pour Jeudi**
+- [ ] Finaliser le schéma entreprise **Pour Jeudi** (on metterait pas la trusted zone dans le réseau interne ?)
 - [ ] (avancé) : config réseaux internes (**postes users**) + résolution DNS (indiquer l'Ip du Serveur **Master**) **Pour Jeudi**
 - [ ] Config mail 
 - [ ] Documenter service mail (installation) 
