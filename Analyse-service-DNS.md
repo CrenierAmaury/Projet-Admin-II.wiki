@@ -7,15 +7,15 @@ DNSmasq: plus léger
  
 ## Comparatif
 
-|   Solution    | OS             | SOA      | Résolveur    |   Sécurité     |  IPv6  |  Prix
-| ------------- | ---------------| -------- | ------------ | -------------- | ------ | --------- 
-|    Bind 9     | All            |  oui     |   oui        |  DNSSEC, TSIG  |  oui   |  gratuit
-|   Dnsmasq     | Linux/Unix     |  oui     |   oui        |  DNSSEC        |  oui   |  gratuit
-|   PowerDNS    | Linux/Unix     |  oui     |   oui        |
-|   Unbound     | All            |          |              |
-| Microsoft DNS | Windows        |          |              |
-|   CoreDNS     | All            |          |              |
-|   Knot        | Linux/Unix     |          |              |
+|   Solution    |      OS        |   SOA      |  Résolveur      |  DNSSEC    |  IPv6 support    |  Prix
+| ------------- | ---------------| ---------- | --------------- | ---------- | ---------------- | --------- 
+|    Bind 9     | All            |  oui       |   oui           |  oui       |   oui            |  gratuit
+|   Dnsmasq     | Linux/Unix     |  oui       |   oui           |  oui       |   oui            |  gratuit
+|   PowerDNS    | Linux/Unix     |  oui       |   oui           |  oui       |   oui            |  gratuit
+|   Unbound     | All            |  limité    |   oui           |  oui       |   oui            |  gratuit
+| Microsoft DNS | Windows        |  oui       |   oui           |  oui       |   oui            |  payant
+|   CoreDNS     | All            |  oui       |   oui           |  oui       |   oui            |  gratuit
+|   Knot        | Linux/Unix     |via Knot-DNS|via Knot-Resolver|  oui       |   oui            |  gratuit
 
 ## Choix, descriptif précis et justification de la solution
 
