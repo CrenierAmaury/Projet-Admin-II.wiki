@@ -18,23 +18,15 @@ Pour le serveur Web en lui même, plusieurs solutions s'offrent à nous dont voi
 * Apache: Deuxième serveur le plus utilisé (33.4% selon w3techs en 2021 mais avec une tendance à la baisse)
 
 Une autre solution est la création d'un serveur avec NodeJS qui permet de réaliser sois même le serveur avec du code JavaScript mais cela nous expose également à plus de possibilités d'erreur et de problèmes de performance pour des sites avec un grand nombre d'utilisateur. Cette solution est très utilisée en phase de développement mais en production la grande majorité des sites sont déployés sur des serveurs Apache ou Nginx.
- 
-## Comparatif Nginx et Apache
-
-|      |      Nginx        |   Apache     |
-| ------------- | ---------------| ---------- |
-|    Bind 9     | All            |  oui       |   
-|   Dnsmasq     | Linux/Unix     |  oui       |
-|   PowerDNS    | Linux/Unix     |  oui       |
-|   Unbound     | All            |  limité    |
-| Microsoft DNS | Windows        |  oui       |
-|   CoreDNS     | All            |  oui       |
 
 ## Choix et justification de la solution
 
-La solution choisie est Bind (open source sous license MPL 2.0) car il comprend toutes les fonctionnalités nécessaires et répond à l'ensemble des critères. D'autres solutions, comme CoreDNS, par exemple, offrent les fonctionnalités souhaitées mais celle ci sont souvent utilisées pour offrir une solution plus légère et facile à implémenter dans un petit réseau. En plus de répondre aux besoins mentionnés, Bind (Bind9) est le logiciel DNS le plus utilisé au monde ce qui permet d'accéder à une documentation importante à travers le site officiel et les forums de discussions sur le sujet. Les mises à jour sont régulières.
+Les deux technologies les plus répandues pour la création de serveur web sont Apache et Nginx. Les principales différences se font au niveau des performances lors de la gestion des requêtes et au niveau de l’utilisation des modules.
 
-Le choix à été effectué dans le soucis d'offrir la solution la plus complète et capable de gérer un réseau de grande taille. En effet, la sociètè peut être ammenée à évoluer et il faut pouvoir continuer de fournir un service de qualiter et maintenable.
+En effet, Nginx utilise nettement moins de ressources pour répondre aux requêtes et cette différence croit de manière exponentielle lorsque le nombre de requête par unité de temps augmente comme le montre le tableau suivant.
+
+
+
 
 ## Eléments de configuration
 
