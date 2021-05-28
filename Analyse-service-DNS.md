@@ -37,5 +37,9 @@ Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable 
 
 ## Choix, descriptif précis et justification de la solution
 
+La solution choisie est Bind (open source sous license MPL 2.0) car il comprend toutes les fonctionnalités nécessaires et répond à l'ensemble des critères. D'autres solutions, comme CoreDNS, par exemple, offrent les fonctionnalités souhaitées. En plus de répondre aux besoins mentionnés, Bind (Bind9) est le logiciel DNS le plus utilisé au monde ce qui permet d'accéder à une documentation importante à travers le site officiel et les forums de discussions sur le sujet. Les mises à jour sont régulières.
+
+Le choix à été effectué dans le soucis d'offrir la solution la plus complète et capable de gérer un réseau de grande taille. En effet, la sociètè peut être ammenée à évoluer et il faut pouvoir continuer à fournir un service de qualiter et maintenable.
+
 ## Eléments de configuration
 
