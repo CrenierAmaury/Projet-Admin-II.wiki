@@ -28,7 +28,7 @@ Victor:
 - [ ] Sécu gestion proto 
 
 Amaury: 
-- [ ] Analayse Web + Analyse Dns **Pour Jeudi**
+- [x] Analayse Web + Analyse Dns **Pour Jeudi**
 - [ ] Config dns de base finie (résoudre le bug) **Pour Jeudi**
 - [ ] Config Web
 - [ ] Doc Web + Dns 
