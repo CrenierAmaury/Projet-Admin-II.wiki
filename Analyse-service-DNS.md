@@ -54,4 +54,19 @@ Le choix à été effectué dans le soucis d'offrir la solution la plus complèt
 * Sécuriser le DNS
 * Vérification de la configuration
 
+## Sources
+
+* https://www.isc.org/bind/
+* https://en.wikipedia.org/wiki/Dnsmasq#:~:text=dnsmasq%20(short%20for%20DNS%20masquerade,not%20in%20the%20global%20DNS.
+* https://www.nlnetlabs.nl/projects/unbound/about/
+* https://www.powerdns.com/
+* https://coredns.io/
+* https://www.knot-dns.cz/
+* https://azure.microsoft.com/en-us/services/dns/
+* https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
+
+
+
+
+
 
