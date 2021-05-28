@@ -11,8 +11,7 @@ Pour répondre à cela nous devons mettre en place un DNS externe (SOA) contenan
 
 # Identification et comparaison des solutions possibles
 
-## Descriptif des solutions possibles
-
+## Descriptif de la solution nécessaire
 Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS.
 
 Techniquement, il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur.
@@ -23,7 +22,7 @@ Le DNSSEC (Domain Name System Security Extensions) doit être disponible ainsi q
 
 Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable pour le prototype mis en place.
  
-## Comparatif
+## Comparatif des solutions disponibles
 
 |   Solution    |      OS        |   SOA      |  Résolveur      |  DNSSEC    |  IPv6 support    |  Prix
 | ------------- | ---------------| ---------- | --------------- | ---------- | ---------------- | --------- 
@@ -35,7 +34,7 @@ Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable 
 |   CoreDNS     | All            |  oui       |   oui           |  oui       |   oui            |  gratuit
 |   Knot        | Linux/Unix     |via Knot-DNS|via Knot-Resolver|  oui       |   oui            |  gratuit
 
-## Choix, descriptif précis et justification de la solution
+## Choix et justification de la solution
 
 La solution choisie est Bind (open source sous license MPL 2.0) car il comprend toutes les fonctionnalités nécessaires et répond à l'ensemble des critères. D'autres solutions, comme CoreDNS, par exemple, offrent les fonctionnalités souhaitées mais celle ci sont souvent utilisées pour offrir une solution plus légère et facile à implémenter dans un petit réseau. En plus de répondre aux besoins mentionnés, Bind (Bind9) est le logiciel DNS le plus utilisé au monde ce qui permet d'accéder à une documentation importante à travers le site officiel et les forums de discussions sur le sujet. Les mises à jour sont régulières.
 
