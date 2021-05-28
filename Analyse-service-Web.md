@@ -8,16 +8,16 @@ Donc, il faut un serveur web sécurisé hébergeant les deux sites et un serveur
 
 # Identification et comparaison des solutions possibles
 
-## Descriptif de la solution nécessaire
-Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS.
+## Solutions disponible
 
-Techniquement, il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur.
+Pour la base de données, nous avons simplement besoin d'un serveur sur lequel MySql est installé et configuré avec les données nécessaires.
 
-Le DNS doit à minima pouvoir être installé sur un système d'exploitation de type Unix avec une préférence pour un support complet de toutes les platformes.
+Pour le serveur Web en lui même, plusieurs solutions s'offrent à nous dont voici les deux incontournables:
 
-Le DNSSEC (Domain Name System Security Extensions) doit être disponible ainsi que le support d'adresse IPv6.
+* Nginx: Serveur Web le plus utilisé (34% selon w3techs en 2021 avec une tendance à la hausse)
+* Apache: Deuxième serveur le plus utilisé (33.4% selon w3techs en 2021 mais avec une tendance à la baisse)
 
-Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable pour le prototype mis en place.
+Une autre solution est la création d'un serveur avec NodeJS qui permet de réaliser sois même le serveur avec du code JavaScript mais cela nous expose également à plus de possibilités d'erreur et de problèmes de performance pour des sites avec un grand nombre d'utilisateur. Cette solution est très utilisée en phase de développement mais en production la grande majorité des sites sont déployés sur des serveurs Apache ou Nginx.
  
 ## Comparatif des solutions disponibles
 
