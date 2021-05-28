@@ -2,7 +2,10 @@
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS. Techniquement il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur. Le DNS doit à minima pouvoir être installé sur un système d'exploitation de type Unix avec une préférence pour un support complet de toutes les platformes. Le DNSSEC (Domain Name System Security Extensions) doit être disponible ainsi que le support d'adresse IPv6.
+Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS.
+Techniquement, il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur.
+Le DNS doit à minima pouvoir être installé sur un système d'exploitation de type Unix avec une préférence pour un support complet de toutes les platformes.
+Le DNSSEC (Domain Name System Security Extensions) doit être disponible ainsi que le support d'adresse IPv6.
 Enfin, une solution gratuite est souhaitable pour l'entreprise et indispensable pour le prototype mis en place.
  
 ## Comparatif
