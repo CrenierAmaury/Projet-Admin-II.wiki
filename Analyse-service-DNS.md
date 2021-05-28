@@ -5,10 +5,10 @@
  
 ## Comparatif
 
-|   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
-| ------------- | ---------------------- | ------------------------------ | ------------------------ |
-|    Bind 9      | Linux/Unix + all (some versions)  |                |               |
-|   Dnsmasq     | Linux/Unix    |              |     |
+|   Solution    | OS | SOA                | Résolveur                  |   Sécurité   |  IPv6  | Prix
+| ------------- | ---------------------- | ------------------------------ | ------------------------ | ----------- | ---------- | --------- 
+|    Bind 9      | Linux/Unix + all (some versions)  |    oui            |     oui          | DNSSEC, TSIG  | oui  | gratuit
+|   Dnsmasq     | Linux/Unix    |      oui        |   ?  |  DNSSEC  | oui
 |   PowerDNS     |       Linux/Unix          |  |              |
 |   Unbound     | All    |        |               |
 |   Microsoft DNS      |  Windows   |  |  |
