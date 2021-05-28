@@ -45,11 +45,11 @@ Le choix à été effectué dans le soucis d'offrir la solution la plus complèt
 * Installer Bind9
 * Ajout du sous-domaine dans le domaine parent (délégation)
 * Créer les fichiers de configurations
-> named.conf (point de départ pointant vers les autres fichiers de configuration)
-> named.conf.default-zones (zones par défaut)
-> named.conf.local (liste des zones locales)
-> named.conf.options (options pour le DNS)
-> fichier de zone (records d'une zone)
+> * named.conf (point de départ pointant vers les autres fichiers de configuration)
+> * named.conf.default-zones (zones par défaut)
+> * named.conf.local (liste des zones locales)
+> * named.conf.options (options pour le DNS)
+> * fichier de zone (records d'une zone)
 * Ajouter Les records nécessaires pour chaque service
 * Vérification de la configuration
 
