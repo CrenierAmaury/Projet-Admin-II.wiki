@@ -19,17 +19,16 @@ Pour le serveur Web en lui même, plusieurs solutions s'offrent à nous dont voi
 
 Une autre solution est la création d'un serveur avec NodeJS qui permet de réaliser sois même le serveur avec du code JavaScript mais cela nous expose également à plus de possibilités d'erreur et de problèmes de performance pour des sites avec un grand nombre d'utilisateur. Cette solution est très utilisée en phase de développement mais en production la grande majorité des sites sont déployés sur des serveurs Apache ou Nginx.
  
-## Comparatif des solutions disponibles
+## Comparatif Nginx et Apache
 
-|   Solution    |      OS        |   SOA      |  Résolveur      |  DNSSEC    |  IPv6 support    |  Prix
-| ------------- | ---------------| ---------- | --------------- | ---------- | ---------------- | --------- 
-|    Bind 9     | All            |  oui       |   oui           |  oui       |   oui            |  gratuit
-|   Dnsmasq     | Linux/Unix     |  oui       |   oui           |  oui       |   oui            |  gratuit
-|   PowerDNS    | Linux/Unix     |  oui       |   oui           |  oui       |   oui            |  gratuit
-|   Unbound     | All            |  limité    |   oui           |  oui       |   oui            |  gratuit
-| Microsoft DNS | Windows        |  oui       |   oui           |  oui       |   oui            |  payant
-|   CoreDNS     | All            |  oui       |   oui           |  oui       |   oui            |  gratuit
-|   Knot        | Linux/Unix     |via Knot-DNS|via Knot-Resolver|  oui       |   oui            |  gratuit
+|   Solution    |      Nginx        |   Apache     |
+| ------------- | ---------------| ---------- |
+|    Bind 9     | All            |  oui       |   
+|   Dnsmasq     | Linux/Unix     |  oui       |
+|   PowerDNS    | Linux/Unix     |  oui       |
+|   Unbound     | All            |  limité    |
+| Microsoft DNS | Windows        |  oui       |
+|   CoreDNS     | All            |  oui       |
 
 ## Choix et justification de la solution
 
