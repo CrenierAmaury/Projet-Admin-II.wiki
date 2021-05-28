@@ -8,7 +8,7 @@ Mettre les docker-compose.yml dans "./prototype"
 ### [Schéma](https://lucid.app/lucidchart/fa9359e9-759e-49ab-b523-302d341b1261/edit?page=e8CfpmR3~kno#)
 Robin : 
 - [x] Analyse mail  **Pour Jeudi**
-- [ ] analyse services internes **Pour Jeudi**
+- [x] analyse services internes **Pour Jeudi**
 - [ ] Finaliser le schéma entreprise **Pour Jeudi**
 - [ ] (avancé) : config réseaux internes (**postes users**) + résolution DNS (indiquer l'Ip du Serveur **Master**) **Pour Jeudi**
 - [ ] Config mail 
