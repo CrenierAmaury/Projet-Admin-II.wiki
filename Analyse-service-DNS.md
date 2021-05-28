@@ -2,18 +2,20 @@
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
+Bind9: le plus gros
+DNSmasq: plus léger
  
 ## Comparatif
 
-|   Solution    | OS | SOA                | Résolveur                  |   Sécurité   |  IPv6  | Prix
-| ------------- | ---------------------- | ------------------------------ | ------------------------ | ----------- | ---------- | --------- 
-|    Bind 9      | Linux/Unix + all (some versions)  |    oui            |     oui          | DNSSEC, TSIG  | oui  | gratuit
-|   Dnsmasq     | Linux/Unix    |      oui        |   ?  |  DNSSEC  | oui
-|   PowerDNS     |       Linux/Unix          |  |              |
-|   Unbound     | All    |        |               |
-|   Microsoft DNS      |  Windows   |  |  |
-| CoreDNS | All | | |
-| Knot | Linux/Unix | | |
+|   Solution    | OS             | SOA      | Résolveur    |   Sécurité     |  IPv6  |  Prix
+| ------------- | ---------------| -------- | ------------ | -------------- | ------ | --------- 
+|    Bind 9     | All            |  oui     |   oui        |  DNSSEC, TSIG  |  oui   |  gratuit
+|   Dnsmasq     | Linux/Unix     |  oui     |   oui        |  DNSSEC        |  oui   |  gratuit
+|   PowerDNS    | Linux/Unix     |  oui     |   oui        |
+|   Unbound     | All            |          |              |
+| Microsoft DNS | Windows        |          |              |
+|   CoreDNS     | All            |          |              |
+|   Knot        | Linux/Unix     |          |              |
 
 ## Choix, descriptif précis et justification de la solution
 
