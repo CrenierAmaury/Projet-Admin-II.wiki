@@ -10,6 +10,7 @@ Il est nécessaire de donc mettre en place une infrastructure mail contenant :
 L'utilisation des protocoles SMTP servent pour l'envoi de mail, IMAP pour la consultation de mail et enfin POP3 pour le téléchargements des mails.
 Il sera également nécessaire de pouvoir attribuer des adresses mails au employés de l'entreprise.
  * Ex : robin@woodytoys.be
+# Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
 Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
