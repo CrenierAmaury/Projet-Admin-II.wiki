@@ -1,13 +1,10 @@
 # Besoins techniques
 
-L’entreprise à besoin mettre en place différents services accessibles depuis un réseau externe:
+WoodyToys désire mettre à disposition un site web vitrine (www.woodytoys.be) présentant l'entreprise et un site de type b2b (b2b.woodytoys.be) pour que les professionnels puissent voir la liste des produits disponibles à la vente et passer éventuellement commande.
 
-* Un site vitrine sur le domaine www.woodytoys.be
-* Un site pour professionnel sur le domaine b2b.woodytoys.be
-* Un accès au service mail
-* Un accès au service de voip
+Pour ce faire, il faut mettre en place un serveur web permettant la publication d'un site web statique (html, css et js) et un site dynamique (html, css, js et un backend en php) permettant d'effectuer des requêtes sur une base de données (MySql).
 
-Pour répondre à cela nous devons mettre en place un DNS externe (SOA) contenant tous les fichiers de zone nécessaires pour accéder aux sous domaines mentionnés.
+Donc, il faut un serveur web sécurisé hébergeant les deux sites et un serveur de base de données hébergeant les données des produits mis en vente.
 
 # Identification et comparaison des solutions possibles
 
