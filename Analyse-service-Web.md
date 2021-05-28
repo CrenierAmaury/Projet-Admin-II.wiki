@@ -37,25 +37,18 @@ D’un point de vue popularité, les deux technologies sont autant présentes su
 
 ## Eléments de configuration
 
-* Installer Bind9
-* Ajout du sous-domaine dans le domaine parent (délégation)
-* Créer les fichiers de configurations
-> * named.conf (point de départ pointant vers les autres fichiers de configuration)
-> * named.conf.default-zones (zones par défaut)
-> * named.conf.local (liste des zones locales)
-> * named.conf.options (options pour le DNS)
-> * fichier de zone (records d'une zone)
-* Ajouter les records nécessaires pour chaque service
-* Sécuriser le DNS
-* Vérification de la configuration
+* installer Nginx
+* intégrer les fichiers des différents sites web
+* installer MySql sur un sevreur et y créé la base de données
+* sécuriser l'accès à la base de données (site et un admin)
+* mettre en place l'accessibilité uniquement via https
+* tester les configurations
 
 ## Sources
 
-* https://www.isc.org/bind/
-* https://en.wikipedia.org/wiki/Dnsmasq#:~:text=dnsmasq%20(short%20for%20DNS%20masquerade,not%20in%20the%20global%20DNS.
-* https://www.nlnetlabs.nl/projects/unbound/about/
-* https://www.powerdns.com/
-* https://coredns.io/
-* https://www.knot-dns.cz/
-* https://azure.microsoft.com/en-us/services/dns/
-* https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
+* https://w3techs.com/technologies/comparison/ws-apache,ws-nginx
+* https://www.plesk.com/blog/various/nginx-vs-apache-which-is-the-best-web-server/
+* https://www.nginx.com/
+* https://projects.apache.org/project.html?httpd-http_server
+
+
