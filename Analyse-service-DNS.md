@@ -50,7 +50,8 @@ Le choix à été effectué dans le soucis d'offrir la solution la plus complèt
 > * named.conf.local (liste des zones locales)
 > * named.conf.options (options pour le DNS)
 > * fichier de zone (records d'une zone)
-* Ajouter Les records nécessaires pour chaque service
+* Ajouter les records nécessaires pour chaque service
+* Sécuriser le DNS
 * Vérification de la configuration
 
 
