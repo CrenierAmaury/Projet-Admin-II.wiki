@@ -1,7 +1,18 @@
 # Besoins techniques
 
+L’entreprise à besoin mettre en place différents services accessibles depuis un réseau externe:
+
+* Un site vitrine sur le domaine www.woodytoys.be
+* Un site pour professionnel sur le domaine b2b.woodytoys.be
+* Un accès au service mail
+* Un accès au service de voip
+
+Pour répondre à cela nous devons mettre en place un DNS externe (SOA) contenant tous les fichiers de zone nécessaires pour accéder aux sous domaines mentionnés.
+
 # Identification et comparaison des solutions possibles
+
 ## Descriptif des solutions possibles
+
 Il existe énomément de solutions disponibles sur le marché pour mettre en place un serveur DNS.
 
 Techniquement, il faut pouvoir mettre en place un SOA (Start Of Authority) et un résolveur.
