@@ -11,12 +11,6 @@ L'utilisation des protocoles SMTP servent pour l'envoi de mail, IMAP pour la con
 Il sera également nécessaire de pouvoir attribuer des adresses mails au employés de l'entreprise.
  * Ex : robin@woodytoys.be
 
-
-# Identification et comparaison des solutions possibles
-<ins>**Les 2 protocoles utilisés</ins> :**
- * SMTP : envoyer et recevoir les mails sur les serveurs
- * POP/IMAP : récupérer les mails sur le serveur afin de les lires
-
 ## Descriptif des solutions possibles
 Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
  * Exim : Basé au départ sur smail, il a largement évolué pour devenir l'un des MTA les plus flexibles et robustes. Les con
