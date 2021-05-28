@@ -45,7 +45,7 @@ Voir [Schéma](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma
   * Site web accessible en interne (simple index.html)
   * Utilisation de la base de donnée MySQL
 * Postes Utilisateurs : 
-  * Créer des postes utilisateurs via des conteneur Docker
+  * Créer des postes utilisateurs via des conteneur Docker afin de pouvoir tester/communiquer avec les différents logiciel
 
 
 
