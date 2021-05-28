@@ -25,8 +25,15 @@ Les deux technologies les plus répandues pour la création de serveur web sont 
 
 En effet, Nginx utilise nettement moins de ressources pour répondre aux requêtes et cette différence croit de manière exponentielle lorsque le nombre de requête par unité de temps augmente comme le montre le tableau suivant.
 
+![Nginx vs Apache performance](https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Images/performance-impact-nginx-vs-apache.png)
 
+Pour ce qui est de la gestion des modules, Apache offre une gestion dynamique qui permet aux modules d’être installés après l’installation et le lancement du serveur alors que Nginx requiert que tous les modules soient en place avant l’installation du serveur.
 
+Même si techniquement pour le projet une solution comme Apache voire un serveur NodeJS aurait largement suffit, nous avons décidé d’utiliser Nginx pour offrir les meilleures performances possibles en imaginant que la société WoodyToys gère un trafic important qui pourrait encore croître.
+
+D’un point de vue popularité, les deux technologies sont autant présentes sur le marché l’une que l’autre mais la tendance est légèrement à la hausse pour Nginx alors que c’est l’inverse pour Apache.
+
+![Nginx vs Apache popularité](https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Images/ws-apache%2Cws-nginx.png)
 
 ## Eléments de configuration
 
