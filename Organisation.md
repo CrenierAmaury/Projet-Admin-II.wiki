@@ -17,7 +17,7 @@ Robin :
 - [ ] Doc + sécu réseaux internes à check 
 
 Victor: 
-- [ ] Analyse VoIp + Analyse Gestion proto **Pour Jeudi** 
+- [ ] Analyse VoIp **Pour Jeudi** 
 - [ ] Analyse Proto **Pour Jeudi**
 - [ ] Config VoIp **Pour Jeudi** (avancer un peu)
 - [ ] Finaliser le schéma prototype + push sur GitHub le schéma (mettre les ports utilisés + text pour expliquer le schéma --> cb de conteneur sur tel ou tel VPS) **Pour Jeudi** 
