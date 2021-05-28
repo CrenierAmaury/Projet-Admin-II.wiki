@@ -21,7 +21,7 @@ Une autre solution est la création d'un serveur avec NodeJS qui permet de réal
  
 ## Comparatif Nginx et Apache
 
-|   Solution    |      Nginx        |   Apache     |
+|      |      Nginx        |   Apache     |
 | ------------- | ---------------| ---------- |
 |    Bind 9     | All            |  oui       |   
 |   Dnsmasq     | Linux/Unix     |  oui       |
