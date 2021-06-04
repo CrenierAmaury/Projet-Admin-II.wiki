@@ -30,7 +30,7 @@
  * [Sécurisation du services internes]()
 
  ## Service VoIP
- * [Analyse service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-VoIPl)
+ * [Analyse service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-Service-VoIP)
  * [Etat des configurations du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-du-service-VoIP)
  * [Documentation du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-du-service-VoIP)
  * [Sécurisation du service VoIP](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-VoIP)
