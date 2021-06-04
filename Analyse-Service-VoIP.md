@@ -18,18 +18,24 @@ Des fonctionnalités comme la visio-conférence, passerelle SIP sont un plus.
 Voici les principaux éléments à mettre en place afin de répondre au mieux au cahier des charges.  
 * La mise en place d'un réseau VoIP passe tout d'abord par la configuration d'un serveur VoIP. 
 * Etablir un plan de numérotation cohérent. 
-* Mettre en place un firewall entre la DMZ où sera hébergé le serveur VoIP et Internet, afin de sécuriser au mieux les appels. 
+* Mettre en place un firewall entre la DMZ où sera hébergé le serveur VoIP et Internet, afin de sécuriser au mieux les appels.
+* Etablir une connexion intranet entre les différents postes.
+* Etablir une connexion interne <=> externe (publique).
+  * Cela passe par la mise en place d'un SOA externe qui fera la connexion avec les lignes publiques vers le réseau interne.
+  * Mais aussi par la configuration d'un PBAX qui reliera les lignes téléphoniques classiques aux réseau VoIP.  
+* Etablir une passerelle SIP vers la téléphonie classique. 
+  
+ 
 
 
 ## Identification et comparaison des solutions possibles
  
-|   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
-| ------------- | ---------------------- | ------------------------------ | ------------------------ |
-|           |     |               |               |
-|        |    |               |     |
-|        |                 |  |               |
-|        |     |        |               |
-|         |     |  |  |
+|   Solution    | Système d'exploitation | Fonctionnalités                 | License                  | Documentation |
+| ------------- | ---------------------- | ------------------------------ | ------------------------ |---------------|
+|    Asterisk   | Linux, Windows, MacOs X|               |               |
+|    3CX        | Linux, Windows         |                            |     |
+|   SIP Foundry |                 |  |               |
+
 
 ## Choix d'implémentation  
 
