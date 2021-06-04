@@ -1,14 +1,11 @@
-# Besoins technique
+## Cahier des charges  
+
+## Besoins techniques
 
 
 
-# Identification et comparaison des solutions possibles
-
-
-## Descriptif des solutions possibles
-
-
-## Comparatif 
+## Identification et comparaison des solutions possibles
+ 
 |   Solution    | Système d'exploitation | Fonctionnalité                 | License                  |
 | ------------- | ---------------------- | ------------------------------ | ------------------------ |
 |           |     |               |               |
@@ -17,13 +14,16 @@
 |        |     |        |               |
 |         |     |  |  |
 
-## Choix, descriptif précis et justification de la solution
+## Choix d'implémentation  
 
 
 
-# Éléments de configuration  
+
+## Etapes de configuration  
+
+## Plan de numérotation 
 
 
 
-# Sources 
+## Sources 
 
