@@ -38,3 +38,6 @@ J'ai également envoyé un mail depuis mon adresse gmail vers directer@l2-7.ephe
 
 **Mail reçu**
 
+## OpenDKIM
+
+Champ domainkey ajouté au DNS
