@@ -41,3 +41,5 @@ J'ai également envoyé un mail depuis mon adresse gmail vers directer@l2-7.ephe
 ## OpenDKIM
 
 Champ domainkey ajouté au DNS
+
+## Enregistrement SPF
