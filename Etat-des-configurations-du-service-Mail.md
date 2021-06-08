@@ -30,7 +30,7 @@ echo "Email body text" | sudo mail -s "Email subject line" robincastermane@gmail
 
 **Mail reçu**
 
-J'ai également envoyé un mail depuis mon adresse gmail vers directer@l2-7.ephec-ti.be : 
+J'ai également envoyé un mail depuis mon adresse gmail vers directeur@l2-7.ephec-ti.be : 
 
 <p align="center">
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/reception_mail.png">
