@@ -43,3 +43,9 @@ J'ai également envoyé un mail depuis mon adresse gmail vers directeur@l2-7.eph
 Champ domainkey ajouté au DNS
 
 ## Enregistrement SPF
+
+Fonctionnelle 
+
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/note_mail.png">
+<p/>
