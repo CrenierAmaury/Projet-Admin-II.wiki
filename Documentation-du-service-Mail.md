@@ -54,18 +54,55 @@ Si tout la console renvoi **1**, la configuration est correcte
  * Redémarrer postfix :  sudo systemctl restart postfix
 
    
-## Pour le service Mail (Dovecot) :
+## Documentation et organisation des fichiers
+```
+/  
+└── etc  
+    ├── /postfix
+    |       ├── main.cf
+    |       ├── master.cf
+    |       ├── mysql-virtual-alias-maps.cf
+    |       ├── mysql-virtual-email2email.cf
+    |       ├── mysql-virtual-mailbox-domains.cf
+    |       └── mysql-virtual-mailbox-maps.cf
+    |
+    ├── /dovecot
+    |        ├── dovecot.conf
+    |        ├── dovecot-sql.conf.ext
+    |        └── /conf.d
+    |               ├── 10-auth.conf
+    |               ├── 10-mail.conf
+    |               ├── 10-master.conf
+    |               ├── 10-ssl.conf
+    |               └── auth-sql.conf.ext
+    |
+    ├── openkdim.conf
+    ├── /openkdim
+    |        ├── KeyTable
+    |        ├── SigningTable
+    |        ├── TrustedHosts
+    |        ├── opendkim.conf
+    |        └── /l2-7.ephec-ti.be
+    |               ├── mail.private
+    |               └── mail.txt
+    |
+    └── opendmarc.conf
 
-###  Configurer les fichiers tels que présent sur le GitHub : 
+```
 
- * /etc/dovecot/dovecot.conf
- * /etc/dovecot/conf.d/10-mail.conf
- * 
- * 
- * 
- * 
+## Maintenance
 
-   
+Si des changements sont nécessaire pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessous dans le schéma arborescent du système. 
+
+
+Par la suite, pour relancer / stop / démarrer un service, il suffit de taper une des commandes suivante : 
+```
+sudo systemctl restart | stop | start postfix
+sudo systemctl restart | stop | start dovecot
+sudo systemctl restart | stop | start openkdim
+sudo systemctl restart | stop | start opendmarc
+
+```
 
 
 
