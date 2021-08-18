@@ -43,4 +43,4 @@
  * [Monitoring (ex. de comp. avancée)](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Monitoring-Prototype)
 
 ## Prototype
- * [Compétences avancées]()
+ * [Compétences avancées](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Comp%C3%A9tences-avanc%C3%A9es)
