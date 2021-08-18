@@ -10,17 +10,17 @@
 
  ## SSH
 * Modifier le port d’écoute ssh et empêcher l’accès root à distance
-** nano /etc/ssh/sshd_config (modifier les lignes port et PermitRootLogin)
-** /etc/init.d/ssh restart
+* nano /etc/ssh/sshd_config (modifier les lignes port et PermitRootLogin)
+* /etc/init.d/ssh restart
 
 ## Fail2ban
-** apt-get install fail2ban
-** cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.conf.backup (crée un backup de la config)
-** nano /etc/fail2ban/jail.conf (modifier la config selon les besoins)
-** /etc/init.d/fail2ban restart
+* apt-get install fail2ban
+* cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.conf.backup (crée un backup de la config)
+* nano /etc/fail2ban/jail.conf (modifier la config selon les besoins)
+* /etc/init.d/fail2ban restart
 
 ## Pare-feu Linux
-** Iptables -L (liste les règles existantes)
+* Iptables -L (liste les règles existantes)
 
 ## UFW
 Permet de garder uniquement les ports ouverts.
