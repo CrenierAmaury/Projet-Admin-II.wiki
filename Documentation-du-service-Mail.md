@@ -90,6 +90,25 @@ Si tout la console renvoi **1**, la configuration est correcte
     └── opendmarc.conf
 
 ```
+## Explication du choix de ces fichiers
+### Postfix
+En ce qui concerne le service mail, nous avons essayé de l'implémenter sur Docker dans un premier temps. Malheureusement se fût sans succès. C'est pourquoi nous l'avons directement installé sur un de nos VPS. 
+
+Les fichiers **main.cf** et **master.cf** contiennent les configurations principale de ce service. Il est possible d'y changer la clé privé, le nom de domaine, etc..
+
+Pour ce qui est des ficher **mysql-virtual** ils permettent de récupérer les adresses mail des utilisateurs, des alias ainsi que le domaine.
+
+### Dovecot
+
+Le fichier **doveco.conf** contient les protocoles utilisés tel que : 
+* imap
+* pop3
+* lmtp
+
+Enfin, en ce qui concerne les fichiers **10-..**, certains permettent de récupérer la clé et le certificat ssl, d'autre comme **10-master.conf** permet d'indiquer les ports utilisés pour chaque protocoles, ou encore pour la gestion des groupes (postfix/dovecot).
+
+### Openkdim et opendmarc 
+Il sont optionnel, cependant ils permettent d'avoir une meilleur sécurité quant à l'échange des mails.
 
 ## 3) Maintenance
 
