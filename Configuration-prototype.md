@@ -39,3 +39,10 @@ Ils sont généralement tous lancé via la commande ```docker-compose up -d```. 
 
 Ceci nous permet de déployer facilement nos services.
 
+## Automatisation : 
+
+Utilisation de **curl** afin d'installer les différents service. Ils seront dés lors installer en 4 étapes (exemple avec la DB mail) : 
+*  ```curl -o download.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/MAIL/db_mail/download.sh```
+* ```chmod 777 download.sh```
+* ```./download.sh```
+* ```docker-compose up -d```
