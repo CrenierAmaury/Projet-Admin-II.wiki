@@ -25,7 +25,7 @@
 
 ## Services internes
  * [Analyse services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-services-internes)
- * [Etat des configurations du services internes]()
+ * [Etat des configurations du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Etat-des-configurations-Service-Interne)
  * [Documentation du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-Service-Interne)
  * [Sécurisation du services internes]()
 
