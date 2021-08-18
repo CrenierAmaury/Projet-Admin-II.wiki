@@ -38,7 +38,7 @@ J'ai également envoyé un mail depuis mon adresse gmail vers directeur@l2-7.eph
 
 **Mail reçu**
 
-## OpenDKIM
+## OpenDKIM + OpendMarc + SPF
 
 Champ domainkey ajouté au DNS
 
