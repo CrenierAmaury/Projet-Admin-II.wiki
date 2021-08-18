@@ -36,3 +36,17 @@ Comme vous pouvez l'apercevoir, la connexion avec la boite mail a bien été eff
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/poste_interne/Envoi_du_mail.png">
 <p/>
 
+* Mail bien envoyé : 
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/poste_interne/mail_sent.png">
+<p/>
+
+
+## 3) Entrez dans un des containers afin de tester notre site vitrine : 
+* Entrez dans le docker, cette fois-ci le commercial n1 : ```docker exec -it Commercial1 bash```
+* Ensuite exécutez la commande ```lynx http://l2-7.ephec-ti.be```
+* Résultat : 
+
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/poste_interne/lynx_site_vitrine.png">
+<p/>
