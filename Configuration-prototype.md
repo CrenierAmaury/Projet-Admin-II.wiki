@@ -25,7 +25,7 @@ En dernières minutes, un étudiant s'est désisté. C'est pourquoi l'organisati
 
 ## Méthode et développement
 
-Nous une branche GitHub attribué pour chaque service
+Nous avons décidé d'utilisé une branche GitHub attribué pour chaque service.
 
 <p align="center">
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/developpement_methode_proto.png">
