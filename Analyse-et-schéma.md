@@ -6,8 +6,8 @@
 
 Nous avons choisi de séparer nos services comme représenté sur le schéma ci-dessus. Nous distinguons deux zones principales : 
 
-* La DMZ : celle représenté sur la gauche. Elle contient les services disponibles vers l'extérieur.
-* Intranet : celle représenté sur la droite. Celle-ci comprend tous les services internes.
+* **La DMZ** : celle représenté sur la gauche. Elle contient les services disponibles vers l'extérieur.
+* **Intranet** : celle représenté sur la droite. Celle-ci comprend tous les services internes.
 
 Nous avons décidé d'utiliser un VPS uniquement pour la zone intranet et de diviser la DMZ sur les 2 autres VPS. 
 
