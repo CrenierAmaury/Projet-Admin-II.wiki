@@ -31,4 +31,11 @@ Nous une branche GitHub attribué pour chaque service
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/developpement_methode_proto.png">
 <p/>
 
+## Docker 
+
+L'outil Docker a pu être exploité dans presque tout les services. Le seul service qui n'a pas pu être mis en place avec Docker est le service mail.
+
+Ils sont généralement tous lancé via la commande ```docker-compose up -d```. Nous utilisons également les images déposés sur DockerHub.
+
+Ceci nous permet de déployer facilement nos services.
 
