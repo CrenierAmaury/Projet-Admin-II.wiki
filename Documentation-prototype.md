@@ -52,7 +52,7 @@ Service déployé :
 
 <details>
 
-## Pour la base de donnée MySQL : 
+## Pour la base de données MySQL : 
 
 ### Sur le VPS : 
 
@@ -80,7 +80,7 @@ Service déployé :
 
  * Avoir au préalable indiquer son MX record 
  * Installer un certificat SSL : sudo certbot certonly --standalone
- * Installer tous les paquet nécessaire : sudo apt-get update && sudo apt-get upgrade
+ * Installer tous les paquets nécessaire : sudo apt-get update && sudo apt-get upgrade
 sudo apt-get install postfix postfix-mysql dovecot-core dovecot-imapd dovecot-pop3d dovecot-lmtpd dovecot-mysql mysql-server 
  * Indiquer son nom de domaine lors de la configuration de postfix
  * Modifier les fichiers tels que déposer sur le répository GitHub : 
@@ -114,6 +114,7 @@ VPS de Victor :
 Installation des postes utilisateurs : 
 
 <details>
+
  * curl -o download.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Interne/download.sh
   * chmod 777 download.sh
   * ./download.sh
