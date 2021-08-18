@@ -1,4 +1,5 @@
-# Installation du service : 
+# Documentation
+## 1) Modification et installation du service : 
 
 ## Pour la base de donnée MySQL : 
 
@@ -54,7 +55,7 @@ Si tout la console renvoi **1**, la configuration est correcte
  * Redémarrer postfix :  sudo systemctl restart postfix
 
    
-## Documentation et organisation des fichiers
+## 2) Documentation et organisation des fichiers
 ```
 /  
 └── etc  
@@ -90,17 +91,17 @@ Si tout la console renvoi **1**, la configuration est correcte
 
 ```
 
-## Maintenance
+## 3) Maintenance
 
 Si des changements sont nécessaire pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessous dans le schéma arborescent du système. 
 
 
 Par la suite, pour relancer / stop / démarrer un service, il suffit de taper une des commandes suivante : 
 ```
-sudo systemctl restart | stop | start postfix
-sudo systemctl restart | stop | start dovecot
-sudo systemctl restart | stop | start openkdim
-sudo systemctl restart | stop | start opendmarc
+sudo systemctl [restart|stop|start|enable] postfix
+sudo systemctl [restart|stop|start|enable] dovecot
+sudo systemctl [restart|stop|start|enable] openkdim
+sudo systemctl [restart|stop|start|enable] opendmarc
 
 ```
 
