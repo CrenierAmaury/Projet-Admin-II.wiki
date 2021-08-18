@@ -26,7 +26,7 @@
 ## Services internes
  * [Analyse services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-services-internes)
  * [Etat des configurations du services internes]()
- * [Documentation du services internes]()
+ * [Documentation du services internes](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Documentation-Service-Interne)
  * [Sécurisation du services internes]()
 
  ## Service VoIP
