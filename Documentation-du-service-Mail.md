@@ -29,10 +29,10 @@
 
  * Avoir au préalable indiquer son MX record 
  * Installer un certificat SSL : sudo certbot certonly --standalone
- * Installer tout les paquet nécessaire : sudo apt-get update && sudo apt-get upgrade
+ * Installer tous les paquet nécessaire : sudo apt-get update && sudo apt-get upgrade
 sudo apt-get install postfix postfix-mysql dovecot-core dovecot-imapd dovecot-pop3d dovecot-lmtpd dovecot-mysql mysql-server 
  * Indiquer son nom de domaine lors de la configuration de postfix
- * Modifier les fichiers tel que déposer sur le répository GitHub : 
+ * Modifier les fichiers tels que déposer sur le répository GitHub : 
    * /etc/postfix/main.cf
    * /etc/postfix/mysql-virtual-mailbox-domains.cf
    * /etc/postfix/mysql-virtual-mailbox-maps.cf
@@ -92,27 +92,27 @@ Si tout la console renvoi **1**, la configuration est correcte
 ```
 ## Explication du choix de ces fichiers
 ### Postfix
-En ce qui concerne le service mail, nous avons essayé de l'implémenter sur Docker dans un premier temps. Malheureusement se fût sans succès. C'est pourquoi nous l'avons directement installé sur un de nos VPS. 
+En ce qui concerne le service mail, nous avons essayé de l'implémenter sur Docker dans un premier temps. Malheureusement, se fût sans succès. C'est pourquoi nous l'avons directement installé sur un de nos VPS. 
 
-Les fichiers **main.cf** et **master.cf** contiennent les configurations principale de ce service. Il est possible d'y changer la clé privé, le nom de domaine, etc..
+Les fichiers **main.cf** et **master.cf** contiennent les configurations principale de ce service. Il est possible d'y changer la clé privée, le nom de domaine, etc..
 
-Pour ce qui est des ficher **mysql-virtual** ils permettent de récupérer les adresses mail des utilisateurs, des alias ainsi que le domaine.
+Pour ce qui est des fichers **mysql-virtual** ils permettent de récupérer les adresses mail des utilisateurs, des alias ainsi que le domaine.
 
 ### Dovecot
 
-Le fichier **doveco.conf** contient les protocoles utilisés tel que : 
+Le fichier **dovecot.conf** contient les protocoles utilisés tels que : 
 * imap
 * pop3
 * lmtp
 
-Enfin, en ce qui concerne les fichiers **10-..**, certains permettent de récupérer la clé et le certificat ssl, d'autre comme **10-master.conf** permet d'indiquer les ports utilisés pour chaque protocoles, ou encore pour la gestion des groupes (postfix/dovecot).
+Enfin, en ce qui concerne les fichiers **10-..**, certains permettent de récupérer la clé et le certificat ssl, d'autre comme **10-master.conf** permet d'indiquer les ports utilisés pour chaque protocole, ou encore pour la gestion des groupes (postfix/dovecot).
 
 ### Openkdim et opendmarc 
-Il sont optionnel, cependant ils permettent d'avoir une meilleur sécurité quant à l'échange des mails.
+Ils sont optionnel, cependant ils permettent d'avoir une meilleure sécurité quant à l'échange des mails.
 
 ## 3) Maintenance
 
-Si des changements sont nécessaire pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessous dans le schéma arborescent du système. 
+Si des changements sont nécessaires pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessous dans le schéma arborescent du système. 
 
 
 Par la suite, pour relancer / stop / démarrer un service, il suffit de taper une des commandes suivante : 
