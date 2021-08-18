@@ -37,7 +37,7 @@
 
 ## Prototype
  * [Analyse et schéma](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma)
- * [Configuration]()
+ * [Configuration](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Configuration-prototype)
  * [Documentation]()
  * [Sécurisation]()
  * [Monitoring (ex. de comp. avancée)]()
