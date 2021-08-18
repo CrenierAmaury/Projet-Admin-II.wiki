@@ -19,6 +19,14 @@
 * Chaque image est suivie d'une explication.
 * Nous indiquons tous nos codes entre des balises : ```Comme ceci```
 
-## Orgranisation du projet
+## Organisation du projet
+
+En dernières minutes, un étudiant s'est désisté. C'est pourquoi l'organisation et la répartition des dernières tâches fût assez compliquées. Etant donné que l'étudiant responsable du service VoIP et du Prototype s'est désisté, nous n'avons pas eu le temps de rattraper sa partie. Cependant, nous avons documenté au maximum la partie du prototype qui lui était dédiée.
+
+## Méthode et développement
+
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/developpement_methode_proto.png">
+<p/>
 
 
