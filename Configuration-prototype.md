@@ -45,6 +45,7 @@ Ceci nous permet de déployer facilement nos services.
 *  [DNS](https://hub.docker.com/r/he201706/dns)
 *  [db](https://hub.docker.com/r/he201706/db)
 *  [php](https://hub.docker.com/r/he201706/php)
+*  [Poste utilisateur](https://hub.docker.com/repository/docker/castermanerobin/admin_2tl2_gr7_woodytoys)
 
 
 ## Automatisation : 
