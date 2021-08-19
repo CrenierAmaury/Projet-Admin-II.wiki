@@ -1,6 +1,38 @@
-# Service Interne
+# Guide de maintenance
 
-* curl -o download.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Interne/download.sh
-* chmod 777 download.sh
-* ./download.sh
-* docker-compose up -d
+## Postes utilisateurs
+
+```
+/  
+└── etc  
+    └── /postes_utilisateurs
+           ├── Dockerfile
+           ├── docker-compose.yml
+           └── resolv.conf
+```
+
+## SOA 
+
+```
+/  
+└── etc  
+    └── /bind
+           ├── name.conf
+           ├── name.conf.local
+           ├── name.conf.options
+           └── woodytoys.intern
+```
+
+## Resolveur
+
+```
+/  
+└── etc  
+    └── /bind
+           ├── name.conf
+           ├── name.conf.local
+           └── name.conf.options
+```
+
+
+Chaque service interne a été déployé via Docker, la maintenance y est donc plus facile.
