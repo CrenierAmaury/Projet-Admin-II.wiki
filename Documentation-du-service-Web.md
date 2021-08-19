@@ -45,4 +45,50 @@ server {
 
 # Maintenance
 ## Mise à jour
+La mise à jour de nginx et des configuration est réalisée au build de l'image grâce aux instruction du dockerfile. Il en est de même pour la mise à jour du conteneur php servant à l'interpretation de site dynamique en php. Pour mettre à jour les configurations, il faut modifier les fichiers et ensuite build l'image avec:
+```
+build -t tag .
+```
+Une version peut être push sur Docker Hub et utilisée directement dans un docker-compose.
+
+## Ajout d'un nouveau site web
+Pour ajouter un site web il faut créer un répertoire au niveau de /usr/share/nginx/html/mon_repertoire et y ajouter les fichiers propres au site en question. Ensuite, dans nginx.conf il faut ajouter un nouveau serveur en spécifiant le port d'écoute et le fichier de départ du site web. Par exemple:
+```
+server {
+        listen       80;
+        server_name  wwww.l2-7.ephec-ti.be;
+
+        location / {
+            limit_except GET HEAD { deny all; }
+            root   /usr/share/nginx/html/www;
+            index  index.html;
+        }
+    }
+```
+Ensuite on build l'image et on peut run en exposant les ports nécessaires 80 et/ou 443.
+Pour terminer, on ajoute le record du site dans le fichier de zone du SOA du domaine.
+
+## Ajout d'un novel utilisateur pour la base de données
+Pour ajouter un nouvel utilisateur, il faut entrer dans le container avec la commande:
+```
+docker exec -it 'tag' bash
+```
+Il est alors possible de rentrer dans l'invit de commande mysql en utilisant un utilisateur de type root avec la commande:
+```
+mysql -p 'password'
+```
+Ensuite on sélectionne le DB avec le commande use et l'on peut ajouter un utilisateur avec une instruction SQL. On peut également modifier DB.
+```
+CREATE USER 'example_user'@'ip' IDENTIFIED WITH mysql_native_password BY 'password';
+```
+On peut lui attribuer les droits désirés avec l'instruction GRANT.
+
+# Troubleshooting
+Pour avoir des informations sur d'éventuelles erreurs, il faut consulter les logs. Il y a les logs principaux du serveur qui sont situé sur le vps en dehors du container dans le répertoire /nginx/logs grâce à la mise en place d'un volume dans un docker-compose qui permet au container d'écrire ses logs directement sur le vps via son fichier /etc/nginx/main_access.log. Différents logs concernant chaque serveur sont disponible dans /etc/nginx. Les logs du container peuvent être consultés via docker logs. Il est également possible de démarrer le container sans deamon et d'observer le stdout.
+
+Il est important de:
+* vérifier le code source des sites
+* vérifier le fichier nginx.conf qui indique les chemins des index
+* observer le code d'erreur retourné pour avoir une information sur l'origine de l'erreur et se diriger vers les bons logs
+
 
