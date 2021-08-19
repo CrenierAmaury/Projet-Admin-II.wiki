@@ -6,21 +6,17 @@ Dans le container la configuration du serveur nginx se trouve dans le répertoir
 /  
 └── etc  
 |    └── /nginx
-|       ├── main.cf
-|       ├── master.cf
-|       ├── mysql-virtual-alias-maps.cf
-|       ├── mysql-virtual-email2email.cf
-|       ├── mysql-virtual-mailbox-domains.cf
-|       └── mysql-virtual-mailbox-maps.cf
+|       └── nginx.conf
 |
 └── usr       
     └── share
           └── nginx
                 └── html
                      └── wwww
-                     |     └── TrustedHosts
+                     |     └── index.html
                      |
                      └── b2b          
-                          └── mail.private
+                          └── index.php
  
 ```
+
