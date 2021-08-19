@@ -1,6 +1,6 @@
 ## Base de données « Mailserver »
 
-La base de données mail est implémenté dans un conteneur Docker et est lancé via un docker-compose.
+La base de données mail est implémentée dans un conteneur Docker et est lancé via un docker-compose.
 
 <p align="center">
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/Base_de_donn%C3%A9e_mail.png">
@@ -17,14 +17,14 @@ Dans la base de données mailserver se trouve 3 tables :
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/postfix.png">
 <p/>
 
-Les fichiers de configurations disponible dans MAIL/postfix_config sont implémenté sur le vps. Le service postifx tourne sans Docker. Des tests on déjà été réalisé pour l'envoie de mail 
+Les fichiers de configurations disponibles dans MAIL/postfix_config sont implémentés sur le vps. Le service postifx tourne sans Docker. Des tests ont déjà été réalisé pour l'envoi de mail 
 
 ### Test Dovecot : 
 <p align="center">
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/dovecot.png">
 <p/>
 
-Les fichiers de configurations disponible dans MAIL/dovecot sont implémenté sur le vps. Le service dovecot tourne sans Docker. Des tests on déjà été réalisé pour l'envoie de mail 
+Les fichiers de configurations disponibles dans MAIL/dovecot sont implémenté sur le vps. Le service dovecot tourne sans Docker. Des tests ont déjà été réalisés pour l'envoi de mail 
 
 echo "Email body text" | sudo mail -s "Email subject line" robincastermane@gmail.com -aFrom:directeur@l2-7.ephec-ti.be
 
@@ -44,7 +44,7 @@ Champ domainkey ajouté au DNS
 
 ## Enregistrement SPF
 
-Fonctionnelle 
+Fonctionnel 
 
 <p align="center">
    <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/note_mail.png">
