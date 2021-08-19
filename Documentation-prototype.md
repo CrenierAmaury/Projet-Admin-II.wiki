@@ -84,14 +84,14 @@ Service déployé :
 sudo apt-get install postfix postfix-mysql dovecot-core dovecot-imapd dovecot-pop3d dovecot-lmtpd dovecot-mysql mysql-server 
  * Indiquer son nom de domaine lors de la configuration de postfix
  * Modifier les fichiers tels que déposer sur le répository GitHub : 
-   * /etc/postfix/main.cf
-   * /etc/postfix/mysql-virtual-mailbox-domains.cf
-   * /etc/postfix/mysql-virtual-mailbox-maps.cf
-   * /etc/postfix/mysql-virtual-alias-maps.cf
+   * -alias-maps.cf
    * /etc/postfix/mysql-virtual-email2email.cf
  * Redémarrer le service postfix : sudo systemctl restart postfix
 
-### <ins>**Tester Postfix**</ins>
+### <ins>**Tester Postfix**</ins/etc/postfix/main.cf
+   * /etc/postfix/mysql-virtual-mailbox-domains.cf
+   * /etc/postfix/mysql-virtual-mailbox-maps.cf
+   * /etc/postfix/mysql-virtual>
 
  * sudo postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
  * sudo postmap -q email1@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
@@ -112,6 +112,29 @@ VPS de Victor :
 * Postes utilisateurs
 
 Installation des postes utilisateurs : 
+
+<details>
+
+ * curl -o download.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Interne/download.sh
+  * chmod 777 download.sh
+  * ./download.sh
+  * docker-compose up -d
+
+</details>
+
+
+VPS de Amaury : 
+* DNS
+* Web
+* ddb
+
+Installation des postes utilisateurs : 
+
+Création des fichiers pour les 3 services : 
+* mkdir dns
+* mkdir web
+* mkdir ddb
+
 
 <details>
 
