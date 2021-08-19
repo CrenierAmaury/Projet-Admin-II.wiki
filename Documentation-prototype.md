@@ -107,7 +107,7 @@ Si tout la console renvoi **1**, la configuration est correcte
 </details>
 
 
-VPS de Victor : 
+## VPS de Victor : 
 * Service Interne
 * Postes utilisateurs
 
@@ -123,7 +123,7 @@ Installation des postes utilisateurs :
 </details>
 
 
-VPS de Amaury : 
+## VPS de Amaury : 
 * DNS
 * Web
 * ddb
@@ -164,3 +164,6 @@ Pour le Db :
   * docker-compose up -d
 
 </details>
+
+Pour finir, il est nécessaire de télécharger le docker-compose.yml via : 
+* curl -o docker-composet.yml https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Prototype/serveur-web-dns/docker-compose.yml
