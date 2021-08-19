@@ -19,7 +19,7 @@ Dans le container la configuration du serveur nginx se trouve dans le répertoir
                           └── index.php
  
 ```
-* nginx.conf est le fichier de configuration du serveur. Il contient des configurations pour l'ensemble du serveur et il définit les différent sites que l'on désire déployé.
+* nginx.conf est le fichier de configuration du serveur. Il contient des configurations pour l'ensemble du serveur et il définit les différents sites que l'on désire déployer.
 
 Options générales:
 ```
@@ -45,7 +45,7 @@ server {
 
 # Maintenance
 ## Mise à jour
-La mise à jour de nginx et des configurations est réalisée au build de l'image grâce aux instruction du dockerfile. Il en est de même pour la mise à jour du conteneur php servant à l'interpretation de site dynamique en php. Pour mettre à jour les configurations, il faut modifier les fichiers et ensuite build l'image avec:
+La mise à jour de nginx et des configurations est réalisée au build de l'image grâce aux instructions du dockerfile. Il en est de même pour la mise à jour du conteneur php servant à l'interpretation de site dynamique en php. Pour mettre à jour les configurations, il faut modifier les fichiers et ensuite build l'image avec:
 ```
 build -t tag .
 ```
@@ -68,23 +68,23 @@ server {
 Ensuite on build l'image et on peut run en exposant les ports nécessaires 80 et/ou 443.
 Pour terminer, on ajoute le record du site dans le fichier de zone du SOA du domaine.
 
-## Ajout d'un novel utilisateur pour la base de données
+## Ajout d'un nouvel utilisateur pour la base de données
 Pour ajouter un nouvel utilisateur, il faut entrer dans le container avec la commande:
 ```
 docker exec -it 'tag' bash
 ```
-Il est alors possible de rentrer dans l'invit de commande mysql en utilisant un utilisateur de type root avec la commande:
+Il est alors possible de rentrer dans l'invite de commande mysql en utilisant un utilisateur de type root avec la commande:
 ```
 mysql -p 'password'
 ```
-Ensuite on sélectionne le DB avec le commande use et l'on peut ajouter un utilisateur avec une instruction SQL. On peut également modifier DB.
+Ensuite on sélectionne le DB avec la commande use et l'on peut ajouter un utilisateur avec une instruction SQL. On peut également modifier la DB.
 ```
 CREATE USER 'example_user'@'ip' IDENTIFIED WITH mysql_native_password BY 'password';
 ```
 On peut lui attribuer les droits désirés avec l'instruction GRANT.
 
 # Troubleshooting
-Pour avoir des informations sur d'éventuelles erreurs, il faut consulter les logs. Il y a les logs principaux du serveur qui sont situé sur le vps en dehors du container dans le répertoire /nginx/logs grâce à la mise en place d'un volume dans un docker-compose qui permet au container d'écrire ses logs directement sur le vps via son fichier /etc/nginx/main_access.log. Différents logs concernant chaque serveur sont disponible dans /etc/nginx. Les logs du container peuvent être consultés via docker logs. Il est également possible de démarrer le container sans deamon et d'observer le stdout.
+Pour avoir des informations sur d'éventuelles erreurs, il faut consulter les logs. Il y a les logs principaux du serveur qui sont situés sur le vps en dehors du container dans le répertoire /nginx/logs grâce à la mise en place d'un volume dans un docker-compose qui permet au container d'écrire ses logs directement sur le vps via son fichier /etc/nginx/main_access.log. Différents logs concernant chaque serveur sont disponibles dans /etc/nginx. Les logs du container peuvent être consultés via docker logs. Il est également possible de démarrer le container sans deamon et d'observer le stdout.
 
 Il est important de:
 * vérifier le code source des sites
