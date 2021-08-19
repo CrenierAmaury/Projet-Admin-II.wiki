@@ -6,16 +6,16 @@ Les attaques peuvent être nombreuses et variées sur un serveur web. Il a des a
 ## HTTPS
 
 Https est le protocole indispensable pour sécuriser la communication entre le serveur et le client sur internet. Pour utiliser le protocole, il faut utiliser le port 443 et être en possèssion de certificats SSL valide.
-Pour obtenir des certificats gratuitement, on peut utiliser Cerbot et Letsencrypt. Il faut installer Cerbot sur le serveur et ensuite générée des clés pour chaques domaines désirés. Ces clès sont ensuite intégrées aux configurations. Dans le cas de nginx, dans le fichier nginx.conf, on indique le chemin des deux fichiers letsencrypt pour chaque domaine.
+Pour obtenir des certificats gratuitement, on peut utiliser Cerbot et Letsencrypt. Il faut installer Cerbot sur le serveur et ensuite générer des clés pour chaques domaines désirés. Ces clès sont ensuite intégrées aux configurations. Dans le cas de nginx, dans le fichier nginx.conf, on indique le chemin des deux fichiers letsencrypt pour chaque domaine.
 
 ## Liaison base de données
 
 Les requêtes sur la base de données se font via un utilisateur spécifique au serveur web qui ne possède que les droits nécessaires sur la base de données concernée. La db n'est pas accepssible de l'extérieur et seul le serveur web est autorisé via l'option bind-address de la config de mysql.
-Dans le container mysl on peut utiliser la commande mysql-ecure-installation et suivre les instructions pour renforcer la sécurité de base.
+Dans le container mysl on peut utiliser la commande mysql-secure-installation et suivre les instructions pour renforcer la sécurité de base.
 
 ## Informations sensibles
 
-Les informations sensibles comme les hôtes les utilisateurs et les mots de passe doivent être insérés via des variables d'environement ou directement à la main sur le serveur pour ne pas les exposer sur internet dans un outil de versionning et ces données ne doivent pas se retrouver en clair dans le code source du site web.
+Les informations sensibles comme les hôtes, les utilisateurs et les mots de passe doivent être insérés via des variables d'environement ou directement à la main sur le serveur pour ne pas les exposer sur internet dans un outil de versionning et ces données ne doivent pas se retrouver en clair dans le code source du site web.
 
 ## Bots
 
