@@ -5,11 +5,11 @@ Dans le container l'ensembles des configurations se retrouve au niveau de réper
 ```
 /  
 └── etc  
-     ├── /bind
+     └── /bind
            ├── named.conf
            ├── named.conf.local
            ├── named.conf.options
-           ├── db.l2-7.ephec-ti.be
+           └── db.l2-7.ephec-ti.be
 
 ```
 
