@@ -38,7 +38,7 @@
 ### Postfix
 En ce qui concerne le service mail, nous avons essayé de l'implémenter sur Docker dans un premier temps. Malheureusement, se fût sans succès. C'est pourquoi nous l'avons directement installé sur un de nos VPS. 
 
-Les fichiers **main.cf** et **master.cf** contiennent les configurations principale de ce service. Il est possible d'y changer la clé privée, le nom de domaine, etc..
+Les fichiers **main.cf** et **master.cf** contiennent les configurations principales de ce service. Il est possible d'y changer la clé privée, le nom de domaine, etc..
 
 Pour ce qui est des fichers **mysql-virtual** ils permettent de récupérer les adresses mail des utilisateurs, des alias ainsi que le domaine.
 
@@ -52,7 +52,7 @@ Le fichier **dovecot.conf** contient les protocoles utilisés tels que :
 Enfin, en ce qui concerne les fichiers **10-..**, certains permettent de récupérer la clé et le certificat ssl, d'autre comme **10-master.conf** permet d'indiquer les ports utilisés pour chaque protocole, ou encore pour la gestion des groupes (postfix/dovecot).
 
 ### Openkdim et opendmarc 
-Ils sont optionnel, cependant ils permettent d'avoir une meilleure sécurité quant à l'échange des mails.
+Ils sont optionnels, cependant ils permettent d'avoir une meilleure sécurité quant à l'échange des mails.
 
 ## 2) Maintenance
 
