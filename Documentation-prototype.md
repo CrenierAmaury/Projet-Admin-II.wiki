@@ -135,10 +135,30 @@ Création des fichiers pour les 3 services :
 * mkdir web
 * mkdir ddb
 
-
+Pour le DNS : 
 <details>
 
- * curl -o download.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Interne/download.sh
+ * curl -o donwload.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/DNS/download.sh
+  * chmod 777 download.sh
+  * ./download.sh
+  * docker-compose up -d
+
+</details>
+
+Pour le Web : 
+<details>
+
+ * curl -o donwload.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/WEB/download.sh
+  * chmod 777 download.sh
+  * ./download.sh
+  * docker-compose up -d
+
+</details>
+
+Pour le Db : 
+<details>
+
+ * curl -o donwload.sh https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/DB/download.sh
   * chmod 777 download.sh
   * ./download.sh
   * docker-compose up -d
