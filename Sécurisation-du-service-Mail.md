@@ -10,7 +10,7 @@ Ce sont des menaces telles que l'interception de message, la perte de message, l
 
 Si un serveur de courrier se voit être mal configuré, il est possible qu'il soit utilisé comme relais afin de diffuser des virus ou des spams. De plus, celui-ci peut se trouver enregistré dans une blacklist.
 
-## 3. Comment avons nous fait face à ces menaces : 
+## 3. Comment avons-nous fait face à ces menaces : 
 
 Afin de protéger l'usurpation d'identité ou autre atteintes aux flux légitimes, il est essentiel de mettre en place une technique de chiffrement/signature : 
  * Enregistrement DKIM
@@ -37,7 +37,7 @@ Exemple de configuration dans le fichier de zone DNS :
 _dmarc          IN  TXT ("v=DMARC1;p=reject;sp=reject;pct=10;adkim=s;aspf=s;")
 ```
 
-Un autre service à été implémenté afin d'éviter l'usurpation de l’identité ainsi que le spam : 
+Un autre service a été implémenté afin d'éviter l'usurpation de l’identité ainsi que le spam : 
 
 
 **C. SPF** : il valide le courrier électronique pour empêcher les spammeurs d'envoyer des messages au nom de notre domaine.
