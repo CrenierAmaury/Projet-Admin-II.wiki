@@ -8,8 +8,11 @@ Le serveur dns est complètement configuré et testé.
 *Le DNS fonctionne également en ipV6 avec l'ajout des options dans la configuration et des RR de type AAAA dans le fichier de zone.
 
 # Vérification du domaine sur nslookup.io
-Record A et AAAA
+
+### Record A et AAAA
+
 ![](https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Images/nslookup1.png)
 
-SOA
+### SOA
+
 ![](https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Images/nslookup2.png)
