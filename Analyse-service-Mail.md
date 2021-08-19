@@ -57,6 +57,7 @@ Il y’a deux parties à développer pour le service mail :
  * Attribuer un mail pour chaque employé + contact
  * Ajouter le nom de domaine pour le service mail
  * Vérifier l'envoie de mail vers l'extérieur
+ * mail reçu et envoyé depuis l'extérieur
 
 (Bonus)
  * Chiffrement mail + anti-spam
