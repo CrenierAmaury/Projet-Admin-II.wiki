@@ -45,7 +45,7 @@ server {
 
 # Maintenance
 ## Mise à jour
-La mise à jour de nginx et des configuration est réalisée au build de l'image grâce aux instruction du dockerfile. Il en est de même pour la mise à jour du conteneur php servant à l'interpretation de site dynamique en php. Pour mettre à jour les configurations, il faut modifier les fichiers et ensuite build l'image avec:
+La mise à jour de nginx et des configurations est réalisée au build de l'image grâce aux instruction du dockerfile. Il en est de même pour la mise à jour du conteneur php servant à l'interpretation de site dynamique en php. Pour mettre à jour les configurations, il faut modifier les fichiers et ensuite build l'image avec:
 ```
 build -t tag .
 ```
