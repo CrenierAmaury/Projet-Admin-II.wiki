@@ -7,18 +7,18 @@ Il est nécessaire de donc mettre en place une infrastructure mail contenant :
  * un serveur SMTP 
  * ainsi qu'un second serveur POP/IMAP 
 
-L'utilisation des protocoles SMTP servent pour l'envoi de mail, IMAP pour la consultation de mail et enfin POP3 pour le téléchargements des mails.
-Il sera également nécessaire de pouvoir attribuer des adresses mails au employés de l'entreprise.
+L'utilisation des protocoles SMTP servent pour l'envoi de mail, IMAP pour la consultation de mail et enfin POP3 pour le téléchargement des mails.
+Il sera également nécessaire de pouvoir attribuer des adresses mails aux employés de l'entreprise.
  * Ex : robin@woodytoys.be
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
+Pour la partie <ins>**SMTP**</ins> du service mail, plusieurs serveurs peuvent être utilisés : 
  * Exim : Basé au départ sur smail, il a largement évolué pour devenir l'un des MTA les plus flexibles et robustes. Les con
- * Postfix : est un serveur de messagerie électronique et un logiciel libre. Il peut être utilisé sur les système d'exploitation Linux et macOs. Il a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail
+ * Postfix : est un serveur de messagerie électronique et un logiciel libre. Il peut être utilisé sur les systèmes d'exploitation Linux et macOs. Il a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail
  * MDaemon : est une application de serveur de messagerie avec des fonctions de groupware pour Microsoft Windows
 
-Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuvent être utilisé : 
+Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuvent être utilisés : 
  * Dovecot : est un serveur IMAP et POP3 open source pour les systèmes d'exploitation de type Unix. Il est rapide, simple à mettre en place, ne nécessite aucune administration particulière et utilise très peu de mémoire.
  * Zimbra : détenue et développée par Zimbra, c'est une suite de logiciels de collaboration, qui comprend un serveur de messagerie et un client Web.
  * MDaemon : est une application de serveur de messagerie avec des fonctions de groupware pour Microsoft Windows. Il prend en charge plusieurs protocoles côté client, notamment IMAP , POP3 et SMTP.
@@ -35,7 +35,7 @@ Pour la partie <ins>**POP/IMAP**</ins> du service mail, plusieurs serveurs peuve
 ## Choix, descriptif précis et justification de la solution
 
 Nous avons choisi d’installer notre serveur mail avec Postfix, Dovecot et MySQL.
-Il y’a deux partie à développer pour le service mail :
+Il y’a deux parties à développer pour le service mail :
   1. Transfert de courrier
   2. Livraison du courrier
 
@@ -54,7 +54,7 @@ Il y’a deux partie à développer pour le service mail :
  * installation de la db mysql dans un conteneur docker
  * Envoyer et recevoir des mails en local
  * Ajouter un mx record + pouvoir communiquer avec le serveur maître
- * Attribuer un mail pour chaque employés + contact
+ * Attribuer un mail pour chaque employé + contact
  * Ajouter le nom de domaine pour le service mail
  * Vérifier l'envoie de mail vers l'extérieur
 
