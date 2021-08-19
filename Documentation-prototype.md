@@ -166,4 +166,5 @@ Pour le Db :
 </details>
 
 Pour finir, il est nécessaire de télécharger le docker-compose.yml via : 
-* curl -o docker-composet.yml https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Prototype/serveur-web-dns/docker-compose.yml
+* curl -o docker-compose.yml https://raw.githubusercontent.com/CrenierAmaury/Projet-Admin-II/main/Prototype/serveur-web-dns/docker-compose.yml
+* docker-compose up -d
