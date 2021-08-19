@@ -8,13 +8,13 @@ Pour ce faire, bind nous permet de le faire simplement en ajoutant un paramètre
 ```
 dnssec-policy default;
 ```
-cette directive est apparue dans les versions récentes de bind et rend les autres options de configuration du dnssec obsolètes. Il faut bien sur correctement configurer sont container docker pour avoir les bonnes permissions sur le répertoire /etc/bind.
+cette directive est apparue dans les versions récentes de bind et rend les autres options de configuration du dnssec obsolètes. Il faut bien sur correctement configurer son container docker pour avoir les bonnes permissions sur le répertoire /etc/bind.
 
 Pour vérifier la mise en place de dnssec on peut utiliser un logiciel externe comme dnssec-analyzer:
 
 ![](https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Images/dnssec.png)
 
-Pour la zone l2-7.ephec-ti.be tout est bon sauf au niveau du DS record qui dépend de la zone parent dont nous n'avons pas accès.
+Pour la zone l2-7.ephec-ti.be tout est bon sauf au niveau du DS record qui dépend de la zone parent dont nous n'avons pas l'accès.
 
 # DDOS, transfert, ...
 Le serveur ayant le rôle de SOA, il est important d'empêcher le transfert de zone et les requêtes récurssives. On évite ainsi d'étre attaqué par un grand nombre de requêtes de ce type parfois utilisées pour une attaque ddos afin de crash le serveur DNS. Pour ce faire on modifie les options suivantes dans la configuration:
