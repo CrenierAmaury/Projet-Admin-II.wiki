@@ -89,6 +89,13 @@ _dmarc          IN  TXT ("v=DMARC1;p=reject;sp=reject;pct=10;adkim=s;aspf=s;")
 ## Mise à jour
 La mise à jour d'Ubuntu et de bind se fait automatiquement au build d'une image docker via le dockerfile contenant la version ubuntu:latest et la commande apt update && apt upgrade pour les packages installés. Les instructions COPY permette de mettre les configurations à jour également. Pour ce faire un fichier download.sh est disponible pour télécharger en une fois tous les fichiers nécessaires pour un build de l'image. La dernière version de l'image est également présente sur Docker Hub sous le tag he201706/dns et est directement utilisable dans un docker-compose.
 
+Pour mettre à jour le service DNS uniquement, il faut stopper le système et utilisé les commandes suivantes:
+```
+apt-get upgrade
+apt-get install --only-upgrade bind9
+```
+Ensuite, il suffit de redémarrer le service. Si le fichier de zone à été modifié il convient d'incrémenter la valeur sérial dans le fichier de zone correspondant afin de mettre à jour les serveur s utilisant cette zone.
+
 ## Ajout d'un record ou d'une configuration
 Modifier le fichier de zone en question (de.l2-7.ephec-ti.be) dans un editeur de texte sur le vps (nano, vim, ...) en y ajoutant le Ressource Record nécessaire (par exemple un RR de type A ou AAAA pour ajouter un nouveau site web). Pour une nouvelle configuration il faut modifier le fichier named.conf.options pour l'ensemble du service DNS ou alors named.conf.local pour modifier les configurations pour une zone en particulier. Ensuite build l'image en tapant la commande suivante au niveau du répertoire de travail:
 ```
@@ -112,6 +119,10 @@ Si un problème survient plusieurs outils sont à disposition pour trouver l'ori
 L'utilisation d'une application externe comme mxtoolbox peut également nous renseigner sur les réponses renvoyée par notre serveur DNS.
 
 # Erreurs fréquentes
-Au niveau de la configuration du DNS, les erreurs les plus courantes sont des erreurs de synthaxe dans les fichiers de zone ou il faut être attentif à ne pas oublier des '.' et ';' indispensables à la bonne interpretation des records par le serveur.
-Ensuite, il ne faut pas oublier d'exposer le port 53 en UDP et pas seulement en TCP.
+Au niveau de la configuration du DNS, les erreurs les plus courantes sont des erreurs de synthaxe dans les fichiers de zone ou il faut être attentif à ne pas oublier des '.' et ';' indispensables à la bonne interpretation des records par le serveur. Certains points sensibles sont à vérifier en priorité:
+* Le nom de la zone en haut du fichier de zone ($ORIGIN)
+* Le nom de la zone au niveau du fichier named.conf.local
+* L'alignement et la synthaxe des Ressourses Records dans le fichier de zone
+
+Ensuite, il ne faut pas oublier d'exposer le port 53 en UDP et pas seulement en TCP (via le docker-compose). Le port doit biensur être autorisé par le firewall et ne pas rentrer en conflit avec un port utilisé par un conteneur Docker.
 
