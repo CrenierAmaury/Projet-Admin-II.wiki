@@ -16,7 +16,7 @@ Dupliquer les serveurs DNS pour que le service soit continu malgré la panne d'u
 
 # Man in the Middle
 Il est important d'éviter qu'un utilisateur puisse intercepter les communications entre un client DNS et un serveur DNS et puisse les utiliser afin de se faire passer pour le serveur auprès du client ce qui pourrait entrainer un vol de données ou une redirection du client avec une fausse réponse à la requête DNS de départ.
-
+## Contre-mesure
 Tout d'abord, il faut simplemnt protéger le serveur hébergant le DNS afin de limiter les possibilités. Pour se faire, il est recommandé d'utiliser un pare-feu, de mettre à jour tous les logiciels et de protéger les données d'accès au serveur.
 
 Ensuite, au niveau du DNS lui même il est possible d'activer DNSSEC qui permet d'authentifier une réponse du DNS via un système de clé publique/clé privée.
