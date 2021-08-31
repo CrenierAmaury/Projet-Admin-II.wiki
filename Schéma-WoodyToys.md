@@ -14,3 +14,15 @@ Voici une liste des ports à ouvrir pour le service mail afin de permettre la tr
 - 587 tcp pour le protocole SMTP/TLS
 - 993 tcp pour le protocole IMAP
 - 995 tcp pour le protocole POP3
+
+Explication pour le serveur **DNS** : 
+
+Le SOA externe est placé dans la DMZ car il doit être accessible depuis l'extérieur pour permettre l'utilisation des sites web vitrine et b2b ainsi que du service mail et voip. 
+
+Le SOA interne est par contre situé dans la trusted zone afin de n'être accessible que par les postes internes et non depuis l'extérieur.
+
+Le service bind utilise le port 53 en TCP et UDP.
+
+Explication pour le serveur **WEB** : 
+
+Le serveur web est en DMZ pour permettre un accès depuis l'extérieur aux services permettant l'affichage d'une page vitrine et d'une page b2b.
