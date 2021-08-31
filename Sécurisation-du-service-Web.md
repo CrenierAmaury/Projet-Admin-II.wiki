@@ -27,14 +27,46 @@ Il faut protéger le serveur via un pare-feu, limiter le nombre de connexion ent
 Https est le protocole indispensable pour sécuriser la communication entre le serveur et le client sur internet. Pour utiliser le protocole, il faut utiliser le port 443 et être en possèssion de certificats SSL valide.
 Pour obtenir des certificats gratuitement, on peut utiliser Cerbot et Letsencrypt. Il faut installer Cerbot sur le serveur et ensuite générer des clés pour chaques domaines désirés. Ces clès sont ensuite intégrées aux configurations. Dans le cas de nginx, dans le fichier nginx.conf, on indique le chemin des deux fichiers letsencrypt pour chaque domaine.
 
+Pour générer le certificat via Cerbot:
+```
+certonly --webroot --webroot-path=/var/www/certbot --email your-email@domain.com --agree-tos --no-eff-email -d l2-7.ephec-ti.be -d b2b.l2-7.ephec-ti.be -d www.l2-7.ephec-ti.be
+```
+Ensuite il faut indiquer au serveur Nginx où trouver les certificats via le fichier de configuration nginx.conf:
+```
+listen       443 ssl http2;
+```
+=> Pour l'ajout d'un serveur
+```
+ssl_protocols TLSv1.2  TLSv1.3 ;
+ssl_certificate /etc/nginx/ssl/live/l2-2.ephec-ti.be/fullchain.pem;
+ssl_certificate_key /etc/nginx/ssl/live/l2-2.ephec-ti.be/privkey.pem;
+```
+=> indiquer au serveur le chemin des clès SSL
+
 ## Liaison base de données
 
 Les requêtes sur la base de données se font via un utilisateur spécifique au serveur web qui ne possède que les droits nécessaires sur la base de données concernée. La db n'est pas accepssible de l'extérieur et seul le serveur web est autorisé via l'option bind-address de la config de mysql.
 Dans le container mysl on peut utiliser la commande mysql-secure-installation et suivre les instructions pour renforcer la sécurité de base.
 
+L'utilisateur ne doit posséder que les droits minimum sur la base de données en question et dans la ligne de commande mysql on entre cette commande pour effectuer l'opération:
+```
+GRANT SELECT,INSERT,UPDATE ON web_db.* TO 'web_user'@'135.125.101.233';
+FLUSH PRIVILEGES;
+```
+Le site web effectuera toutes ses requêtes à travers cette utilisateur.
+
 ## Informations sensibles
 
 Les informations sensibles comme les hôtes, les utilisateurs et les mots de passe doivent être insérés via des variables d'environement ou directement à la main sur le serveur pour ne pas les exposer sur internet dans un outil de versionning et ces données ne doivent pas se retrouver en clair dans le code source du site web.
+Dans notre cas les informations sensibles ont simplement été remplacée par des étoiles ****.
+
+## Bind Params
+
+Utilisation de la fonction bind_params(x, x) pour éviter l'injection SQL par l'ajout de paramètres aux scripts SQL pour ne pas influencer la procédure SQL par des informations provenant du client.
+```
+$stmt->bind_param("si", $nom, $prix); (dans index.php ligne 35)
+```
+On spécifie le type et le variables attendues.
 
 ## Bots
 
