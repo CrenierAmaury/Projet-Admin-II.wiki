@@ -51,6 +51,29 @@ build -t tag .
 ```
 Une version peut être push sur Docker Hub et utilisée directement dans un docker-compose.
 
+Pour mettre à jour uniquement le service Nginx plusieurs étapes sont nécessaires:
+* Réaliser un backup de la configuration
+```
+cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
+```
+* Installer les dépendances
+```
+apt-get install software-properties-common python-software-properties
+```
+* Ajouter le référentiel de la version stable
+```
+add-apt-repository ppa:nginx/stable
+```
+* Réaliser un upgrade
+```
+apt-get update
+```
+* Installer Nginx
+```
+apt-get install nginx
+```
+* Choisir de garder l'ancienne config quand le service le demande à l'installation
+
 ## Ajout d'un nouveau site web
 Pour ajouter un site web il faut créer un répertoire au niveau de /usr/share/nginx/html/mon_repertoire et y ajouter les fichiers propres au site en question. Ensuite, dans nginx.conf il faut ajouter un nouveau serveur en spécifiant le port d'écoute et le fichier de départ du site web. Par exemple:
 ```
@@ -66,9 +89,11 @@ server {
     }
 ```
 Ensuite on build l'image et on peut run en exposant les ports nécessaires 80 et/ou 443.
-Pour terminer, on ajoute le record du site dans le fichier de zone du SOA du domaine.
+**DNS**: Pour terminer, on ajoute le record du site dans le fichier de zone du SOA du domaine.
 
 ## Ajout d'un nouvel utilisateur pour la base de données
+Il ne devrait pas être nécessaire d'ajouter un nouvel utilisateur en DB. Cependant si l'ajout d'un nouveau site web nécessite un nouvel utilisateur avec des droits limités sur certaines tables ou sur un DB alors la démarche est expliquée ci dessous.
+
 Pour ajouter un nouvel utilisateur, il faut entrer dans le container avec la commande:
 ```
 docker exec -it 'tag' bash
@@ -90,5 +115,17 @@ Il est important de:
 * vérifier le code source des sites
 * vérifier le fichier nginx.conf qui indique les chemins des index
 * observer le code d'erreur retourné pour avoir une information sur l'origine de l'erreur et se diriger vers les bons logs
+
+# Erreurs fréquentes:
+
+L'erreur la plus courante est l'impossibilité de joindre un site web dans le navigateur. Pour trouver la cause du problème il convient de vérifier si tous les services sont en cours d'exécution via
+```
+sevice --status-all
+```
+On vérifie que Nginx soit démarré et que le service php le soit également pour le site b2b.
+
+Il est ensuite important de vérifier le fichier de configuration (nginx.conf) surtout au niveau des chemins vers les différents fichiers des sites web.
+
+Enfin, il faut s'assurer que le problème n'est pas situé au niveau du DNS avec un mauvais Ressource Record (avec nslookup par exemple) qui empêche de joindre le le site en question.
 
 
