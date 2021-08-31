@@ -1,6 +1,25 @@
 # Attaques
-
 Les attaques peuvent être nombreuses et variées sur un serveur web. Il a des attaques directement liées au serveur comme du DDOS  ou une attaque de type man in the middle. Les sites web sont aussi vulnérables aux attaques de type injection Sql aux travers des formulaires intéragissant avec la base de données. Enfin, des informations sensibles mal protégées notamment sur des outils de versionning tel que git peuvent rapidement offrir une porte d'entrée à la base de données.
+
+## Les injections
+Cette attaque consiste en une injection de code via les formulaires présents sur un site web. Le code alors injecté peut forcer le serveur web à faire ce qu'il veut. L'injection peut être réalisée avec un script SQL par exemple et le serveur exécutera toutes les requêtes frauduleuses sur la base de données.
+### Contre-mesure
+Il est important de limiter les possibilités d'entrées dans les champs texte au minimum nécessaire pour le bon fonctionnement du site web et ne pas laisser le champ texte libre de toute vérification.
+
+## Force brute d'authentification
+Le site est attaqué directement par un essai de valeurs d'authentification via un outil spécifique. Si l'attaquant découvre un utilisateur et son mot de passe, il peut alors pénétrer l'application web.
+### Contre-mesure
+On peut limiter le nombre de tentative de login par utilisateur ou par IP et augmenter le délai entre chaque tentative. Un système d'authentification multi-factoriel est une excellente défence face à ce type de menace. Les droits d'accès et les privilèges doivent être correctement géré en fonction du niveau de l'utilisateur.
+
+## Accès au fichier du serveur
+Si le serveur lui même est vulnérable, un pirate pourrait accéder aux fichiers des sites web et les supprimer ou en modifier le contenu.
+### Contre-mesure
+Modifier les droit d'accés sur les fichiers propres aux sites web et à leur configuration via les permissions de fichiers du serveur.
+
+## DDOS
+Un pirate commandant un grand nombre de client (zombies ou bots) innonde le serveur web de requête et lorsque celui ci ne peux plus y répondre il sature et engendre une panne. Les sites web hébergés ne sont donc plus disponibles.
+### Contre-mesure
+Il faut protéger le serveur via un pare-feu, limiter le nombre de connexion entrante par IP et configurer correctement fail2ban.
 
 # Solutions
 ## HTTPS
