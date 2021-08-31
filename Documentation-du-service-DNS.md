@@ -90,7 +90,7 @@ _dmarc          IN  TXT ("v=DMARC1;p=reject;sp=reject;pct=10;adkim=s;aspf=s;")
 La mise à jour d'Ubuntu et de bind se fait automatiquement au build d'une image docker via le dockerfile contenant la version ubuntu:latest et la commande apt update && apt upgrade pour les packages installés. Les instructions COPY permette de mettre les configurations à jour également. Pour ce faire un fichier download.sh est disponible pour télécharger en une fois tous les fichiers nécessaires pour un build de l'image. La dernière version de l'image est également présente sur Docker Hub sous le tag he201706/dns et est directement utilisable dans un docker-compose.
 
 ## Ajout d'un record ou d'une configuration
-Modifier le fichier en question dans un editeur de texte sur le vps (nano, vim, ...) et ensuite build l'image en tapant la commande suivante au niveau du répertoire de travail:
+Modifier le fichier de zone en question (de.l2-7.ephec-ti.be) dans un editeur de texte sur le vps (nano, vim, ...) en y ajoutant le Ressource Record nécessaire (par exemple un RR de type A ou AAAA pour ajouter un nouveau site web). Pour une nouvelle configuration il faut modifier le fichier named.conf.options pour l'ensemble du service DNS ou alors named.conf.local pour modifier les configurations pour une zone en particulier. Ensuite build l'image en tapant la commande suivante au niveau du répertoire de travail:
 ```
 docker build -t 'tag' .
 ```
