@@ -45,13 +45,35 @@ PIDFILE="${HOMEDIR}spamd.pid"
 CRON=1
 ```
 
+4. De plus, il nous avons du modifier les fichiers de configurations de Postfix 
 
+* ```sudo nano /etc/postfix/master.cf```
+
+Ligne de code à ajouter : 
+
+```
+smtp      inet  n       -       -       -       -       smtpd
+-o content_filter=spamassassin
+```
+
+```
+spamassassin unix -     n       n       -       -       pipe
+user=spamd argv=/usr/bin/spamc -f -e
+/usr/sbin/sendmail -oi -f ${sender} ${recipient}
+```
+
+
+5. Pour finir il est nécessaire de démarrer spamassassin ainsi que de redémarrer postfix
+* ```sudo systemctl start spamassassin```
+* ```sudo systemctl enable spamassassin```
+* ```sudo systemctl restart postfix```
 
 Afin de protéger l'usurpation d'identité ou autre atteintes aux flux légitimes, il est essentiel de mettre en place une technique de chiffrement/signature : 
  * Enregistrement DKIM
  * Enregistrement DMARC
  
-**A. DKIM** : le MTA (Mail Transfert Agent => Postfix), se charge de signer numériquement tous les émails envoyés avec une clé privée contenue sur le serveur. Le destinataire peut alors vérifier l'intégrité du corps ainsi que les en-têtes du message grâce à la clé publique fournie par le domainkey, qui est un champ TXT contenu dans les fichiers de zone de vos DNS.
+### DKIM 
+Le MTA (Mail Transfert Agent => Postfix), se charge de signer numériquement tous les émails envoyés avec une clé privée contenue sur le serveur. Le destinataire peut alors vérifier l'intégrité du corps ainsi que les en-têtes du message grâce à la clé publique fournie par le domainkey, qui est un champ TXT contenu dans les fichiers de zone de vos DNS.
 
 Exemple de configuration dans le fichier de zone DNS : 
 ```
@@ -59,7 +81,8 @@ mail._domainkey	IN	TXT	( "v=DKIM1; h=sha256; k=rsa; "
 	  "p=**********" )  ; ----- Clé mail pour le domaine l2-7.ephec-ti.be
 ```
 
-**B. DMARC** : Cette spécification permet de réduire l'usage abusif des emails, tels que le spam, le phishing en ajoutant une couche supplémentaire dans le processus d'authentification des mails.
+### DMARC : 
+Cette spécification permet de réduire l'usage abusif des emails, tels que le spam, le phishing en ajoutant une couche supplémentaire dans le processus d'authentification des mails. Elle permet aux expéditeurs et destinataires d’améliorer et vérifier la protection du domaine contre les emails frauduleux.
 
 Celui-ci utilise **DKIM** et **SPF** et permet d'informer les autres fournisseurs de mail des actions à entreprendre lorsqu'ils reçoivent un mail provenant de notre domaine.
 
@@ -72,18 +95,29 @@ Exemple de configuration dans le fichier de zone DNS :
 _dmarc          IN  TXT ("v=DMARC1;p=reject;sp=reject;pct=10;adkim=s;aspf=s;")
 ```
 
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/secu_mail2.png">
+<p/>
+
 Un autre service a été implémenté afin d'éviter l'usurpation de l’identité ainsi que le spam : 
 
-
-**C. SPF** : il valide le courrier électronique pour empêcher les spammeurs d'envoyer des messages au nom de notre domaine.
-
-
+### SPF
+Il valide le courrier électronique pour empêcher les spammeurs d'envoyer des messages au nom de notre domaine.
 
 Exemple de configuration dans le fichier de zone DNS : 
 ```
-@               IN     TXT             "v=spf1 a mx ip4:**.**.**.** ~all"
+@               IN     TXT             "v=spf1 a mx ip4:51.210.42.26 ~all"
 ```
+
+Ceci indique que seul le serveur 51.210.42.26 (mail dans notre cas) peut envoyer des emails pour ce domaine
+
+Etat des configurations via mail-tester : 
+
+<p align="center">
+   <img size 40% src="https://github.com/CrenierAmaury/Projet-Admin-II/blob/main/Image_wiki/secu_admin1.png">
+<p/>
 
 ### Source 
 
 https://www.linode.com/docs/guides/email-with-postfix-dovecot-and-mysql/
+https://www.mail-tester.com/test-4iqyv9oc0&reloaded=1
