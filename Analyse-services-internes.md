@@ -40,12 +40,14 @@ Voir [Schéma](https://github.com/CrenierAmaury/Projet-Admin-II/wiki/Sch%C3%A9ma
 * DNS (accessible seulement en interne) : 
   * Installer Bind9
   * Implémenter et configurer Bind en tant que résolveur et SOA interne
+  * Création du fichier de named.conf.local pour ajouter le chemin du fichier de zone 
   * Référencés tous les services dans la zone interne du DNS
 * Serveur Web : 
   * Site web accessible en interne (simple index.html)
   * Utilisation de la base de données MySQL
 * Postes Utilisateurs : 
   * Créer des postes utilisateurs via une machine ubuntu afin de pouvoir tester/communiquer avec les différents logiciels
+  * Configurer le fichier **resolv.conf**, celui-ci permet d'indiquer au pc l'ip du resolveur. nameserver avec l'adresse ip du resolveur
 
 
 
