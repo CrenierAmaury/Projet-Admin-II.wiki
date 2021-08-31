@@ -29,7 +29,7 @@ Le serveur web est en DMZ pour permettre un accès depuis l'extérieur aux servi
 
 La DB et le service web interne (pour l'intranet) sont situés en trusted zone étant donné que l'accès extérieur n'est pas requis et qu'il est donc important de protéger l'accès par un pare-feu en les placant dans la zone trusted.
 
-Les ports utilisé sont:
+Les ports utilisés sont:
 - 80: http
 - 443: https
 - 3306: mysql (DB)
