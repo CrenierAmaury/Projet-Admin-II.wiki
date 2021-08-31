@@ -61,12 +61,20 @@ Les étapes ensuite sont simple à suivre, il suffit d'encoder un mot de passe, 
 C'est un système de prévention contre les intrusions dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans notre système. Ce logiciel est essentiel afin de se prémunir contre toute attaque brutale contre nos services.
 
 * Installation : 
-``````
-```
-* apt-get install fail2ban
-* cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.conf.backup (crée un backup de la config)
-* nano /etc/fail2ban/jail.conf (modifier la config selon les besoins)
-* /etc/init.d/fail2ban restart
+
+```apt-get install fail2ban```
+
+* Après avoir installé le paquet, il nous sera demandé de modifier le fichier de configuration de fail2ban. Il est donc plus sur d'en faire une copie au préalable : 
+
+```cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.conf.backup```
+
+* Nos modifications se feront donc dans ce fichier : 
+
+```nano /etc/fail2ban/jail.conf```
+* Pour finir, redémarrer le service fail2ban : 
+
+```/etc/init.d/fail2ban restart```
+
 
 ## Pare-feu Linux
 * Iptables -L (liste les règles existantes)
@@ -74,9 +82,11 @@ C'est un système de prévention contre les intrusions dont le but est de bloque
 ## UFW
 Permet de garder uniquement les ports ouverts.
 
-* sudo apt-get install ufw
-* Permettre le transmission de paquet tcp sur le port 80 : 
-    * sudo ufw allow 80/tcp
-    * sudo ufw allow http/tcp
+* Installation : 
+```sudo apt-get install ufw```
+
+* Ici, prenons l'exemple de notre serveur Web. Nous devons lui permettre la transmission de paquet tcp sur le port 80 : 
+ ```sudo ufw allow 80/tcp```
+ ```sudo ufw allow http/tcp```
 
 
