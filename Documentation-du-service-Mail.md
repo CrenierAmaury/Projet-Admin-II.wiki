@@ -56,23 +56,55 @@ Ils sont optionnels, cependant ils permettent d'avoir une meilleure sécurité q
 
 ## 2) Maintenance
 
-Si des changements sont nécessaires pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessous dans le schéma arborescent du système. 
+Si des changements sont nécessaires pour un des services, il suffit de regarder les fichiers adéquat situer ci-dessus dans le schéma arborescent du système. 
+
+**Prérequis** : 
+
+Il est nécessaire de se mettre en root afin de pouvoir mettre à jour le service désiré.
+
+### Postfix  
+
+Afin de mettre à jour le service Postfix, entrez les commandes suivantes : 
+
+* ```systemctl stop postfix``` -> cette commande permet de stopper le service Postfix
+* ```apt-get install --only-upgrade postfix``` -> permet uniquement de mettre à jour le service Postfix
+* ```systemctl start postfix``` -> celle-ci permet de démarrer le service Postfix
+
+### Dovecot 
+
+Afin de mettre à jour le service Dovecot, entrez les commandes suivantes : 
+
+* ```systemctl stop dovecot``` -> cette commande permet de stopper le service Dovecot
+* ```apt-get install --only-upgrade dovecot``` -> permet uniquement de mettre à jour le service Dovecot
+* ```systemctl start dovecot``` -> celle-ci permet de démarrer le service Dovecot
 
 
-Par la suite, pour relancer / stop / démarrer un service, il suffit de taper une des commandes suivante : 
-```
-sudo systemctl [restart|stop|start|enable] postfix
-sudo systemctl [restart|stop|start|enable] dovecot
-sudo systemctl [restart|stop|start|enable] openkdim
-sudo systemctl [restart|stop|start|enable] opendmarc
 
-```
+## 3) Troobleshooting
+
+### Logs
+
+Tous les logs concernant le service mail peuvent être trouvés dans le fichier ```/var/log/mail.log```. **Postfix** enregistre tous les échecs et succès dans ce même fichier.
+
+En ce qui concerne la lecture des logs pour le service **Dovecot**, ceux-ci seront disponible via la chemin ```/var/log/dovecot.log```.
+
+Dans l'exemple pour **Postfix**, il est possible de lire les logs via la commande **cat**, comme ceci : 
+* ```cat /var/log/mail.log```
 
 
+## 4) Erreurs fréquentes
+
+* Dans un premier temps, une première erreur fréquente porte sur la syntaxe des configurations. Si les fichiers de configurations ont été changés, il est important de vérifier que chaque fin de ligne est suivie d'un ```;``` et que chaque accolade ouverte soit fermé par la suite. Nous pouvons également parler des commentaires ou des espaces qui sont écrit au mauvais endroit.
+* Vérifier également que les ports nécessaire au relay et au retrait des mails soient bien ouvert.
+* Il y'a un risque que le service ne reçoit plus de mail entrant si la mailbox est remplie
 
 
+## Sources
 
-
+* https://www.linode.com/docs/guides/troubleshooting-problems-with-postfix-dovecot-and-mysql/
+* https://doc.dovecot.org/configuration_manual/quick_configuration/
+* https://postfix.traduc.org/index.php/OVERVIEW.html
+* http://www.postfix.org/DEBUG_README.html
 
  
 
