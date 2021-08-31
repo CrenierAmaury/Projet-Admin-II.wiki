@@ -1,4 +1,4 @@
-## 1. Menace 
+## 1. Menace / Risque
 
 ### Le spam / virus / vers : 
 **Spam** : il s'agit en général d'envois de mail en grande quantité effectuées à des fins publicitaires. Ils représentent une grande partie du flux des emails.
@@ -6,11 +6,46 @@
 ### Atteintes aux flux légitimes
 Ce sont des menaces telles que l'interception de message, la perte de message, l'usurpation identité, etc.
 
+Une autre menace serait également de capturer les trames d'envoie de mail. Il sera donc nécessaire d'avoir une méthode permettant de chiffrer les mails.
+
 ## 2. Conséquence de ces menaces : 
 
 Si un serveur de courrier se voit être mal configuré, il est possible qu'il soit utilisé comme relais afin de diffuser des virus ou des spams. De plus, celui-ci peut se trouver enregistré dans une blacklist.
 
 ## 3. Comment avons-nous fait face à ces menaces : 
+
+### Le spam 
+
+il s'agit ici de la réception d'email pas voulu, ces mails sont souvent envoyés en grand nombre à des fins publicitaires. Si notre serveur mail se retrouve mal configuré, il peut servir de serveur relais. Notre serveur peut donc se retrouver black listé.
+
+Solution : **SpamAssassin** <br>
+C'est une plateforme gratuite et open source qui nous permet de trouver et de filtrer les courriers électroniques indésirables. Ce logiciel est généralement utilisé avec Postfix et Dovecot.
+
+1. Installation du service SpamAssasin
+
+```sudo apt-get install spamassassion spamc```
+
+2. Ensuite nous avons crée un utilisateur spamd
+
+```sudo adduser spamd --disabled-login```
+
+3. De plus nous avons configurer le fichier ```/etc/default/spamassassin``` comme suit
+
+```
+...
+
+HOMEDIR="/home/spamd/"
+
+OPTIONS="--create-prefs --max-children 5 --username spamd --helper-home-dir ${HOMEDIR} -s ${HOMEDIR}spamd.log"
+
+PIDFILE="${HOMEDIR}spamd.pid"
+
+...
+
+CRON=1
+```
+
+
 
 Afin de protéger l'usurpation d'identité ou autre atteintes aux flux légitimes, il est essentiel de mettre en place une technique de chiffrement/signature : 
  * Enregistrement DKIM
@@ -48,3 +83,7 @@ Exemple de configuration dans le fichier de zone DNS :
 ```
 @               IN     TXT             "v=spf1 a mx ip4:**.**.**.** ~all"
 ```
+
+### Source 
+
+https://www.linode.com/docs/guides/email-with-postfix-dovecot-and-mysql/
