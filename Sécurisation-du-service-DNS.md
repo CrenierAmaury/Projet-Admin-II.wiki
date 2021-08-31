@@ -36,8 +36,8 @@ Pour vérifier la mise en place de dnssec on peut utiliser un logiciel externe c
 
 Pour la zone l2-7.ephec-ti.be tout est bon sauf au niveau du DS record qui dépend de la zone parent dont nous n'avons pas l'accès.
 
-## Empêcher les récurssions
-Le serveur ayant le rôle de SOA, il est important d'empêcher le transfert de zone et les requêtes récurssives. On évite ainsi d'étre attaqué par un grand nombre de requêtes de ce type parfois utilisées pour une attaque ddos afin de crash le serveur DNS. Pour ce faire on modifie les options suivantes dans la configuration:
+## Empêcher les récurssions et le transfert de zone (SOA)
+Le serveur ayant le rôle de **SOA**, il est important d'empêcher le transfert de zone et les requêtes récurssives. On évite ainsi d'étre attaqué par un grand nombre de requêtes de ce type parfois utilisées pour une attaque ddos afin de crash le serveur DNS. Pour ce faire on modifie les options suivantes dans la configuration:
 ```
 recursion no;
 allow-transfer { none; };
