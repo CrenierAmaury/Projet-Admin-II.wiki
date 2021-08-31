@@ -28,7 +28,7 @@ Pour ce faire, bind nous permet de le faire simplement en ajoutant un paramètre
 ```
 dnssec-policy default;
 ```
-cette directive est apparue dans les versions récentes de bind et rend les autres options de configuration du dnssec obsolètes. Il faut bien sur correctement configurer son container docker pour avoir les bonnes permissions sur le répertoire /etc/bind.
+Cette directive est apparue dans les versions récentes de bind et rend les autres options de configuration du dnssec obsolètes. Il faut bien sur correctement configurer son container docker pour avoir les bonnes permissions sur le répertoire /etc/bind.
 
 Pour vérifier la mise en place de dnssec on peut utiliser un logiciel externe comme dnssec-analyzer:
 
