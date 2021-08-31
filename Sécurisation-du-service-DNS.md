@@ -28,6 +28,8 @@ Pour ce faire, bind nous permet de le faire simplement en ajoutant un paramètre
 ```
 dnssec-policy default;
 ```
+=> Dans named.conf.options (tout le service) ou named.conf.local (pour une zone en particulier)
+
 Cette directive est apparue dans les versions récentes de bind et rend les autres options de configuration du dnssec obsolètes. Il faut bien sur correctement configurer son container docker pour avoir les bonnes permissions sur le répertoire /etc/bind.
 
 Pour vérifier la mise en place de dnssec on peut utiliser un logiciel externe comme dnssec-analyzer:
@@ -42,4 +44,5 @@ Le serveur ayant le rôle de **SOA**, il est important d'empêcher le transfert 
 recursion no;
 allow-transfer { none; };
 ```
+=> Dans named.conf.options (tout le service) ou named.conf.local (pour une zone en particulier)
 
