@@ -30,11 +30,11 @@ Voici les principaux éléments à mettre en place afin de répondre au mieux au
 
 ## Identification et comparaison des solutions possibles
  
-|   Solution    | Système d'exploitation | Fonctionnalités                 | License                  | Documentation |
-| ------------- | ---------------------- | ------------------------------ | ------------------------ |---------------|
-|    Asterisk   | Linux, Windows, MacOs X|               |               |
-|    3CX        | Linux, Windows         |                            |     |
-|   SIP Foundry |                 |  |               |
+|   Solution    | Système d'exploitation | Fonctionnalités                 | License                  | Documentation  |
+| ------------- | ---------------------- | ------------------------------- | ------------------------ |----------------|
+|    Asterisk   | Linux, Windows, MacOs X|                                 |                          |                |
+|    3CX        | Linux, Windows         |                                 |                          |                |
+|   SIP Foundry |                        |                                 |                          |                |
 
 
 ## Choix d'implémentation  
